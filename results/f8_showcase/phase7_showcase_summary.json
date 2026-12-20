@@ -1,0 +1,23 @@
+{
+  "case1_top5_muts": [
+    "A82P",
+    "I3L",
+    "K48A",
+    "D92N",
+    "K60H"
+  ],
+  "case2_top5_muts": [
+    "A31L",
+    "A31I",
+    "A31V",
+    "H15L",
+    "G102R"
+  ],
+  "case2_dead_traps_vetoed": 6,
+  "case3_n_designs_folded": 9,
+  "case3_boltz2_wall_sec": 45.23,
+  "case3_mean_plddt_tails": 76.71,
+  "case3_mean_plddt_chimeras": 43.15,
+  "case3_all_novel_lt_40pct": true,
+  "case3_all_cationic_across_pH": false
+}

@@ -1,0 +1,145 @@
+{
+  "generated_at": "2026-12-18T15:16:02",
+  "preflight_status": "PASS",
+  "gpu_job_id": "19858",
+  "gpu_hostname": "ncugpu-g1",
+  "cpu_job_id": "19857",
+  "cpu_hostname": "ncucpu-c6",
+  "gpu_checks": {
+    "esm_ezy_pyg_cuda": {
+      "status": "PASS",
+      "python": "3.10.14",
+      "torch": "2.3.1",
+      "cuda": "11.8",
+      "torch_geometric": "2.7.0",
+      "transformers": "4.48.1",
+      "esm": "3.2.1",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_vram_gb": 23.65
+    },
+    "ml_models_and_metaprefix": {
+      "status": "PASS",
+      "protgpt2_metaprefix_smoke": {
+        "status": "PASS",
+        "elapsed_sec": 3.27,
+        "peak_vram_gb": 1.55,
+        "prefix_grad_ok": true
+      },
+      "esmc_600m_cache": {
+        "exists": true
+      },
+      "stability_arc_cache": {
+        "exists": true
+      },
+      "esm2_t33_cache": {
+        "exists": true
+      },
+      "esm_if1_cache": {
+        "exists": true
+      }
+    },
+    "boltz2": {
+      "status": "PASS",
+      "wrapper_exists": true,
+      "submit_script_exists": true,
+      "conf_ckpt": true,
+      "aff_ckpt": true,
+      "cli_help_rc": 0
+    },
+    "amber24_pmemd_cuda": {
+      "status": "PASS",
+      "elapsed_sec": 1.22,
+      "min_rc": 0,
+      "md_rc": 0,
+      "stderr_tail": "           0\nNote: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL\n"
+    },
+    "openmm8_gpu_smoke": {
+      "status": "PASS",
+      "openmm_version": "8.2",
+      "available_platforms": [
+        "Reference",
+        "CPU",
+        "CUDA",
+        "OpenCL"
+      ],
+      "used_platform": "CUDA",
+      "potential_energy_kcal_mol": -7716.18,
+      "elapsed_sec": 3.15
+    },
+    "third_party_repos": {
+      "ringavity": true,
+      "hyplm_flash": true,
+      "stabilityarc": true,
+      "guesser": false,
+      "metaprefix": true
+    }
+  },
+  "cpu_checks": {
+    "bio_cli": {
+      "mmseqs": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/mmseqs"
+      },
+      "hmmsearch": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/hmmsearch"
+      },
+      "diamond": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/diamond"
+      },
+      "foldseek": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/foldseek"
+      },
+      "mkdssp": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/mkdssp"
+      },
+      "cd-hit": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/cd-hit"
+      }
+    },
+    "amber24_and_packmol": {
+      "tleap": true,
+      "antechamber": true,
+      "parmchk2": true,
+      "cpptraj": true,
+      "packmol": true,
+      "orca": true
+    },
+    "foodenzy_phys_imports": {
+      "status": "PASS",
+      "openmm": "8.2",
+      "rdkit": "2026.09.3",
+      "mdtraj": "1.11.1",
+      "MDAnalysis": "2.11.0",
+      "pydantic": "2.14.4"
+    },
+    "gfn2_xtb_scan_smoke": {
+      "status": "PASS",
+      "elapsed_sec": 0.24,
+      "returncode": 0,
+      "xtbscan_log_exists": true,
+      "stdout_tail": "-time:     0 d,  0 h,  0 min,  0.223 sec\n *  cpu-time:     0 d,  0 h,  0 min,  2.661 sec\n * ratio c/w:    11.920 speedup\n SCF:\n * wall-time:     0 d,  0 h,  0 min,  0.003 sec\n *  cpu-time:     0 d,  0 h,  0 min,  0.036 sec\n * ratio c/w:    12.345 speedup\n ANC optimizer:\n * wall-time:     0 d,  0 h,  0 min,  0.106 sec\n *  cpu-time:     0 d,  0 h,  0 min,  1.260 sec\n * ratio c/w:    11.934 speedup\n\n",
+      "stderr_tail": "normal termination of xtb\nNote: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL\n"
+    },
+    "orca_r2scan3c_smoke": {
+      "status": "PASS",
+      "elapsed_sec": 11.57,
+      "returncode": 0,
+      "final_sp_energy_Eh": -266.181847885824,
+      "stderr_tail": ""
+    }
+  },
+  "resolved_paths": {
+    "primary_md_engine": "amber24_pmemd_cuda_SPFP",
+    "portable_md_engine": "openmm_8.2_platform_CUDA",
+    "xtb_bin": "/public/home/zhouzc/.conda/envs/foodenzy_phys/bin/xtb",
+    "orca_bin": "/public/software/orca-5.0.4/orca",
+    "boltz2_submit": "/public/home/zhouzc/bin/submit-boltz2",
+    "boltz2_job_script": "/public/home/zhouzc/bin/boltz2-slurm-job.sh",
+    "compute_nodes_offline": true
+  }
+}

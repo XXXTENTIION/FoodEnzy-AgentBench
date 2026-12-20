@@ -1,0 +1,857 @@
+{
+  "timestamp": "2026-12-18T16:09:27",
+  "slurm_job_id": "19867",
+  "layer_a_per_dms": {
+    "A0A247D711_LISMN_Stadelmann_2021": {
+      "n": 1653,
+      "selection_type": "Activity",
+      "stabilityarc_in_train": false,
+      "esm2_t30_llr": {
+        "spearman": 0.0969,
+        "ndcg10": 0.4702,
+        "recall10": 0.0
+      },
+      "esm2_t33_llr": {
+        "spearman": 0.0661,
+        "ndcg10": 0.3434,
+        "recall10": 0.0
+      },
+      "esmc_600m_llr": {
+        "spearman": 0.1191,
+        "ndcg10": 0.4227,
+        "recall10": 0.1
+      },
+      "stabilityarc_score": {
+        "spearman": 0.3919,
+        "ndcg10": 0.4461,
+        "recall10": 0.0
+      },
+      "tier1_consensus_seq_only": {
+        "spearman": 0.0945,
+        "ndcg10": 0.2793,
+        "recall10": 0.0
+      },
+      "tier1_consensus_all": {
+        "spearman": 0.2474,
+        "ndcg10": 0.5108,
+        "recall10": 0.1
+      }
+    },
+    "A4GRB6_PSEAI_Chen_2020": {
+      "n": 5004,
+      "selection_type": "OrganismalFitness",
+      "stabilityarc_in_train": false,
+      "esm2_t30_llr": {
+        "spearman": 0.6548,
+        "ndcg10": 0.5667,
+        "recall10": 0.1
+      },
+      "esm2_t33_llr": {
+        "spearman": 0.7383,
+        "ndcg10": 0.639,
+        "recall10": 0.4
+      },
+      "esmc_600m_llr": {
+        "spearman": 0.7152,
+        "ndcg10": 0.6722,
+        "recall10": 0.5
+      },
+      "stabilityarc_score": {
+        "spearman": 0.6077,
+        "ndcg10": 0.7588,
+        "recall10": 0.4
+      },
+      "tier1_consensus_seq_only": {
+        "spearman": 0.7361,
+        "ndcg10": 0.6969,
+        "recall10": 0.6
+      },
+      "tier1_consensus_all": {
+        "spearman": 0.7631,
+        "ndcg10": 0.6649,
+        "recall10": 0.4
+      }
+    },
+    "AMIE_PSEAE_Wrenbeck_2017": {
+      "n": 6227,
+      "selection_type": "Activity",
+      "stabilityarc_in_train": false,
+      "esm2_t30_llr": {
+        "spearman": 0.4276,
+        "ndcg10": 0.4426,
+        "recall10": 0.1
+      },
+      "esm2_t33_llr": {
+        "spearman": 0.5569,
+        "ndcg10": 0.4853,
+        "recall10": 0.3
+      },
+      "esmc_600m_llr": {
+        "spearman": 0.5023,
+        "ndcg10": 0.5235,
+        "recall10": 0.3
+      },
+      "stabilityarc_score": {
+        "spearman": 0.4245,
+        "ndcg10": 0.713,
+        "recall10": 0.1
+      },
+      "tier1_consensus_seq_only": {
+        "spearman": 0.5515,
+        "ndcg10": 0.4695,
+        "recall10": 0.3
+      },
+      "tier1_consensus_all": {
+        "spearman": 0.5843,
+        "ndcg10": 0.5396,
+        "recall10": 0.3
+      }
+    },
+    "BLAT_ECOLX_Firnberg_2014": {
+      "n": 4783,
+      "selection_type": "OrganismalFitness",
+      "stabilityarc_in_train": false,
+      "esm2_t30_llr": {
+        "spearman": 0.6573,
+        "ndcg10": 0.8677,
+        "recall10": 0.6
+      },
+      "esm2_t33_llr": {
+        "spearman": 0.7369,
+        "ndcg10": 0.8691,
+        "recall10": 0.7
+      },
+      "esmc_600m_llr": {
+        "spearman": 0.7399,
+        "ndcg10": 0.8761,
+        "recall10": 0.6
+      },
+      "stabilityarc_score": {
+        "spearman": 0.5867,
+        "ndcg10": 0.8872,
+        "recall10": 0.4
+      },
+      "tier1_consensus_seq_only": {
+        "spearman": 0.7491,
+        "ndcg10": 0.8915,
+        "recall10": 0.8
+      },
+      "tier1_consensus_all": {
+        "spearman": 0.789,
+        "ndcg10": 0.8326,
+        "recall10": 0.5
+      }
+    },
+    "BLAT_ECOLX_Jacquier_2013": {
+      "n": 989,
+      "selection_type": "OrganismalFitness",
+      "stabilityarc_in_train": false,
+      "esm2_t30_llr": {
+        "spearman": 0.6257,
+        "ndcg10": 0.6055,
+        "recall10": 0.5
+      },
+      "esm2_t33_llr": {
+        "spearman": 0.7035,
+        "ndcg10": 0.7753,
+        "recall10": 0.9
+      },
+      "esmc_600m_llr": {
+        "spearman": 0.7063,
+        "ndcg10": 0.7854,
+        "recall10": 0.8
+      },
+      "stabilityarc_score": {
+        "spearman": 0.5017,
+        "ndcg10": 0.7338,
+        "recall10": 0.7
+      },
+      "tier1_consensus_seq_only": {
+        "spearman": 0.7158,
+        "ndcg10": 0.772,
+        "recall10": 0.8
+      },
+      "tier1_consensus_all": {
+        "spearman": 0.7286,
+        "ndcg10": 0.7606,
+        "recall10": 0.7
+      }
+    },
+    "ESTA_BACSU_Nutschel_2020": {
+      "n": 2172,
+      "selection_type": "Stability",
+      "stabilityarc_in_train": true,
+      "esm2_t30_llr": {
+        "spearman": 0.267,
+        "ndcg10": 0.6127,
+        "recall10": 0.3
+      },
+      "esm2_t33_llr": {
+        "spearman": 0.2994,
+        "ndcg10": 0.6479,
+        "recall10": 0.1
+      },
+      "esmc_600m_llr": {
+        "spearman": 0.3166,
+        "ndcg10": 0.7299,
+        "recall10": 0.3
+      },
+      "stabilityarc_score": {
+        "spearman": 0.788,
+        "ndcg10": 0.9498,
+        "recall10": 0.8
+      },
+      "tier1_consensus_seq_only": {
+        "spearman": 0.3178,
+        "ndcg10": 0.6913,
+        "recall10": 0.1
+      },
+      "tier1_consensus_all": {
+        "spearman": 0.5642,
+        "ndcg10": 0.9029,
+        "recall10": 0.6
+      }
+    },
+    "Q59976_STRSQ_Romero_2015": {
+      "n": 2999,
+      "selection_type": "Activity",
+      "stabilityarc_in_train": false,
+      "esm2_t30_llr": {
+        "spearman": 0.5156,
+        "ndcg10": 0.6898,
+        "recall10": 0.1
+      },
+      "esm2_t33_llr": {
+        "spearman": 0.5719,
+        "ndcg10": 0.783,
+        "recall10": 0.6
+      },
+      "esmc_600m_llr": {
+        "spearman": 0.6571,
+        "ndcg10": 0.8637,
+        "recall10": 0.3
+      },
+      "stabilityarc_score": {
+        "spearman": 0.5336,
+        "ndcg10": 0.7691,
+        "recall10": 0.2
+      },
+      "tier1_consensus_seq_only": {
+        "spearman": 0.6394,
+        "ndcg10": 0.8767,
+        "recall10": 0.5
+      },
+      "tier1_consensus_all": {
+        "spearman": 0.6591,
+        "ndcg10": 0.8827,
+        "recall10": 0.5
+      }
+    },
+    "Q837P4_ENTFA_Meier_2023": {
+      "n": 697,
+      "selection_type": "Activity",
+      "stabilityarc_in_train": false,
+      "esm2_t30_llr": {
+        "spearman": 0.4909,
+        "ndcg10": 0.6931,
+        "recall10": 0.2
+      },
+      "esm2_t33_llr": {
+        "spearman": 0.5149,
+        "ndcg10": 0.7245,
+        "recall10": 0.3
+      },
+      "esmc_600m_llr": {
+        "spearman": 0.5207,
+        "ndcg10": 0.7194,
+        "recall10": 0.3
+      },
+      "stabilityarc_score": {
+        "spearman": 0.19,
+        "ndcg10": 0.7344,
+        "recall10": 0.2
+      },
+      "tier1_consensus_seq_only": {
+        "spearman": 0.5288,
+        "ndcg10": 0.7145,
+        "recall10": 0.3
+      },
+      "tier1_consensus_all": {
+        "spearman": 0.4598,
+        "ndcg10": 0.7924,
+        "recall10": 0.3
+      }
+    },
+    "VG08_BPP22_Tsuboyama_2023_2GP8": {
+      "n": 723,
+      "selection_type": "Stability",
+      "stabilityarc_in_train": true,
+      "esm2_t30_llr": {
+        "spearman": 0.6011,
+        "ndcg10": 0.8413,
+        "recall10": 0.4
+      },
+      "esm2_t33_llr": {
+        "spearman": 0.6549,
+        "ndcg10": 0.8505,
+        "recall10": 0.5
+      },
+      "esmc_600m_llr": {
+        "spearman": 0.5743,
+        "ndcg10": 0.7888,
+        "recall10": 0.2
+      },
+      "stabilityarc_score": {
+        "spearman": 0.9436,
+        "ndcg10": 0.9989,
+        "recall10": 1.0
+      },
+      "tier1_consensus_seq_only": {
+        "spearman": 0.6248,
+        "ndcg10": 0.8164,
+        "recall10": 0.3
+      },
+      "tier1_consensus_all": {
+        "spearman": 0.8005,
+        "ndcg10": 0.8911,
+        "recall10": 0.6
+      }
+    },
+    "VRPI_BPT7_Tsuboyama_2023_2WNM": {
+      "n": 1047,
+      "selection_type": "Stability",
+      "stabilityarc_in_train": true,
+      "esm2_t30_llr": {
+        "spearman": 0.507,
+        "ndcg10": 0.8112,
+        "recall10": 0.5
+      },
+      "esm2_t33_llr": {
+        "spearman": 0.5874,
+        "ndcg10": 0.7705,
+        "recall10": 0.3
+      },
+      "esmc_600m_llr": {
+        "spearman": 0.6313,
+        "ndcg10": 0.8245,
+        "recall10": 0.4
+      },
+      "stabilityarc_score": {
+        "spearman": 0.9469,
+        "ndcg10": 0.9848,
+        "recall10": 1.0
+      },
+      "tier1_consensus_seq_only": {
+        "spearman": 0.6352,
+        "ndcg10": 0.7919,
+        "recall10": 0.4
+      },
+      "tier1_consensus_all": {
+        "spearman": 0.8033,
+        "ndcg10": 0.8725,
+        "recall10": 0.7
+      }
+    }
+  },
+  "layer_a_summary": {
+    "all_10_dms": {
+      "esm2_t30_llr": {
+        "mean_spearman": 0.4844,
+        "ci95": [
+          0.3658,
+          0.5823
+        ],
+        "mean_ndcg10": 0.6601
+      },
+      "esm2_t33_llr": {
+        "mean_spearman": 0.543,
+        "ci95": [
+          0.4018,
+          0.6554
+        ],
+        "mean_ndcg10": 0.6889
+      },
+      "esmc_600m_llr": {
+        "mean_spearman": 0.5483,
+        "ci95": [
+          0.4182,
+          0.6561
+        ],
+        "mean_ndcg10": 0.7206
+      },
+      "stabilityarc_score": {
+        "mean_spearman": 0.5915,
+        "ci95": [
+          0.4448,
+          0.73
+        ],
+        "mean_ndcg10": 0.7976
+      },
+      "tier1_consensus_seq_only": {
+        "mean_spearman": 0.5593,
+        "ci95": [
+          0.4222,
+          0.6699
+        ],
+        "mean_ndcg10": 0.7
+      },
+      "tier1_consensus_all": {
+        "mean_spearman": 0.6399,
+        "ci95": [
+          0.5239,
+          0.7377
+        ],
+        "mean_ndcg10": 0.765
+      }
+    },
+    "external_unseen_7_dms": {
+      "esm2_t30_llr": {
+        "mean_spearman": 0.4955,
+        "ci95": [
+          0.3399,
+          0.6151
+        ],
+        "mean_ndcg10": 0.6194
+      },
+      "esm2_t33_llr": {
+        "mean_spearman": 0.5555,
+        "ci95": [
+          0.3686,
+          0.6958
+        ],
+        "mean_ndcg10": 0.6599
+      },
+      "esmc_600m_llr": {
+        "mean_spearman": 0.5658,
+        "ci95": [
+          0.3958,
+          0.6941
+        ],
+        "mean_ndcg10": 0.6947
+      },
+      "stabilityarc_score": {
+        "mean_spearman": 0.4623,
+        "ci95": [
+          0.3616,
+          0.5514
+        ],
+        "mean_ndcg10": 0.7203
+      },
+      "tier1_consensus_seq_only": {
+        "mean_spearman": 0.5736,
+        "ci95": [
+          0.3931,
+          0.7064
+        ],
+        "mean_ndcg10": 0.6715
+      },
+      "tier1_consensus_all": {
+        "mean_spearman": 0.6045,
+        "ci95": [
+          0.4583,
+          0.7301
+        ],
+        "mean_ndcg10": 0.7119
+      }
+    },
+    "stabilityarc_intrain_3_dms": {
+      "esm2_t30_llr": {
+        "mean_spearman": 0.4584,
+        "ci95": [
+          0.267,
+          0.6011
+        ],
+        "mean_ndcg10": 0.7551
+      },
+      "esm2_t33_llr": {
+        "mean_spearman": 0.5139,
+        "ci95": [
+          0.2994,
+          0.6549
+        ],
+        "mean_ndcg10": 0.7563
+      },
+      "esmc_600m_llr": {
+        "mean_spearman": 0.5074,
+        "ci95": [
+          0.3166,
+          0.6313
+        ],
+        "mean_ndcg10": 0.7811
+      },
+      "stabilityarc_score": {
+        "mean_spearman": 0.8928,
+        "ci95": [
+          0.788,
+          0.9469
+        ],
+        "mean_ndcg10": 0.9778
+      },
+      "tier1_consensus_seq_only": {
+        "mean_spearman": 0.5259,
+        "ci95": [
+          0.3178,
+          0.6352
+        ],
+        "mean_ndcg10": 0.7665
+      },
+      "tier1_consensus_all": {
+        "mean_spearman": 0.7227,
+        "ci95": [
+          0.5642,
+          0.8033
+        ],
+        "mean_ndcg10": 0.8888
+      }
+    }
+  },
+  "layer_b_by_matrix": {
+    "M0_Buffer": {
+      "n_records": 1002,
+      "n_enzymes_ge15": 5,
+      "models": {
+        "esm2_t30_llr": {
+          "macro_spearman": 0.4393,
+          "macro_ndcg10": 0.6954,
+          "pooled_spearman": 0.3136
+        },
+        "esm2_t33_llr": {
+          "macro_spearman": 0.5559,
+          "macro_ndcg10": 0.7907,
+          "pooled_spearman": 0.4015
+        },
+        "esmc_600m_llr": {
+          "macro_spearman": 0.5944,
+          "macro_ndcg10": 0.8769,
+          "pooled_spearman": 0.5011
+        },
+        "stabilityarc_score": {
+          "macro_spearman": 0.5886,
+          "macro_ndcg10": 0.7783,
+          "pooled_spearman": 0.6294
+        },
+        "tier1_consensus_seq_only": {
+          "macro_spearman": 0.593,
+          "macro_ndcg10": 0.8607,
+          "pooled_spearman": 0.4702
+        },
+        "tier1_consensus_all": {
+          "macro_spearman": 0.6749,
+          "macro_ndcg10": 0.8748,
+          "pooled_spearman": 0.5853
+        },
+        "evidgnn_pred_ddg": {
+          "macro_spearman": 0.6113,
+          "macro_ndcg10": 0.7081,
+          "pooled_spearman": 0.5436
+        }
+      }
+    },
+    "M1_AcidJuice": {
+      "n_records": 423,
+      "n_enzymes_ge15": 4,
+      "models": {
+        "esm2_t30_llr": {
+          "macro_spearman": 0.2772,
+          "macro_ndcg10": 0.7084,
+          "pooled_spearman": 0.4221
+        },
+        "esm2_t33_llr": {
+          "macro_spearman": 0.4482,
+          "macro_ndcg10": 0.8043,
+          "pooled_spearman": 0.5478
+        },
+        "esmc_600m_llr": {
+          "macro_spearman": 0.4871,
+          "macro_ndcg10": 0.7988,
+          "pooled_spearman": 0.5469
+        },
+        "stabilityarc_score": {
+          "macro_spearman": 0.4394,
+          "macro_ndcg10": 0.702,
+          "pooled_spearman": 0.6016
+        },
+        "tier1_consensus_seq_only": {
+          "macro_spearman": 0.4879,
+          "macro_ndcg10": 0.7996,
+          "pooled_spearman": 0.565
+        },
+        "tier1_consensus_all": {
+          "macro_spearman": 0.5133,
+          "macro_ndcg10": 0.8298,
+          "pooled_spearman": 0.641
+        },
+        "evidgnn_pred_ddg": {
+          "macro_spearman": 0.4607,
+          "macro_ndcg10": 0.7997,
+          "pooled_spearman": 0.4541
+        }
+      }
+    },
+    "M1b_MildAcid": {
+      "n_records": 220,
+      "n_enzymes_ge15": 3,
+      "models": {
+        "esm2_t30_llr": {
+          "macro_spearman": 0.3625,
+          "macro_ndcg10": 0.7873,
+          "pooled_spearman": 0.3965
+        },
+        "esm2_t33_llr": {
+          "macro_spearman": 0.3925,
+          "macro_ndcg10": 0.8309,
+          "pooled_spearman": 0.3248
+        },
+        "esmc_600m_llr": {
+          "macro_spearman": 0.3565,
+          "macro_ndcg10": 0.8166,
+          "pooled_spearman": 0.3205
+        },
+        "stabilityarc_score": {
+          "macro_spearman": 0.638,
+          "macro_ndcg10": 0.8677,
+          "pooled_spearman": 0.7261
+        },
+        "tier1_consensus_seq_only": {
+          "macro_spearman": 0.3744,
+          "macro_ndcg10": 0.8189,
+          "pooled_spearman": 0.3474
+        },
+        "tier1_consensus_all": {
+          "macro_spearman": 0.5699,
+          "macro_ndcg10": 0.8724,
+          "pooled_spearman": 0.5572
+        },
+        "evidgnn_pred_ddg": {
+          "macro_spearman": 0.4917,
+          "macro_ndcg10": 0.7892,
+          "pooled_spearman": 0.474
+        }
+      }
+    },
+    "M4_ColdPasteur": {
+      "n_records": 545,
+      "n_enzymes_ge15": 8,
+      "models": {
+        "esm2_t30_llr": {
+          "macro_spearman": 0.2934,
+          "macro_ndcg10": 0.7277,
+          "pooled_spearman": 0.2913
+        },
+        "esm2_t33_llr": {
+          "macro_spearman": 0.3229,
+          "macro_ndcg10": 0.7537,
+          "pooled_spearman": 0.3308
+        },
+        "esmc_600m_llr": {
+          "macro_spearman": 0.3349,
+          "macro_ndcg10": 0.7744,
+          "pooled_spearman": 0.3699
+        },
+        "stabilityarc_score": {
+          "macro_spearman": 0.2981,
+          "macro_ndcg10": 0.7193,
+          "pooled_spearman": 0.4017
+        },
+        "tier1_consensus_seq_only": {
+          "macro_spearman": 0.3412,
+          "macro_ndcg10": 0.7902,
+          "pooled_spearman": 0.2529
+        },
+        "tier1_consensus_all": {
+          "macro_spearman": 0.3546,
+          "macro_ndcg10": 0.7942,
+          "pooled_spearman": 0.2974
+        },
+        "evidgnn_pred_ddg": {
+          "macro_spearman": 0.2971,
+          "macro_ndcg10": 0.655,
+          "pooled_spearman": 0.3256
+        }
+      }
+    }
+  },
+  "key_antimicrobial_lysozymes": {
+    "T4_Endolysin": {
+      "M0_Buffer": {
+        "n": 116,
+        "median_pH": 6.7,
+        "esm2_t30_llr": 0.39,
+        "esm2_t33_llr": 0.4246,
+        "esmc_600m_llr": 0.499,
+        "stabilityarc_score": 0.7473,
+        "tier1_consensus_seq_only": 0.4925,
+        "tier1_consensus_all": 0.6466,
+        "evidgnn_pred_ddg": 0.6871
+      },
+      "M1_AcidJuice": {
+        "n": 238,
+        "median_pH": 3.0,
+        "esm2_t30_llr": 0.4177,
+        "esm2_t33_llr": 0.573,
+        "esmc_600m_llr": 0.5574,
+        "stabilityarc_score": 0.6478,
+        "tier1_consensus_seq_only": 0.5966,
+        "tier1_consensus_all": 0.7029,
+        "evidgnn_pred_ddg": 0.5184
+      },
+      "M1b_MildAcid": {
+        "n": 158,
+        "median_pH": 5.4,
+        "esm2_t30_llr": 0.339,
+        "esm2_t33_llr": 0.2828,
+        "esmc_600m_llr": 0.233,
+        "stabilityarc_score": 0.6703,
+        "tier1_consensus_seq_only": 0.2738,
+        "tier1_consensus_all": 0.495,
+        "evidgnn_pred_ddg": 0.3846
+      },
+      "M4_ColdPasteur": {
+        "n": 75,
+        "median_pH": 6.5,
+        "esm2_t30_llr": 0.5494,
+        "esm2_t33_llr": 0.4497,
+        "esmc_600m_llr": 0.5699,
+        "stabilityarc_score": 0.7973,
+        "tier1_consensus_seq_only": 0.5457,
+        "tier1_consensus_all": 0.6775,
+        "evidgnn_pred_ddg": 0.7438
+      }
+    },
+    "HEWL_E1105": {
+      "M0_Buffer": {
+        "n": 54,
+        "median_pH": 6.4,
+        "esm2_t30_llr": 0.6587,
+        "esm2_t33_llr": 0.7258,
+        "esmc_600m_llr": 0.6945,
+        "stabilityarc_score": 0.3698,
+        "tier1_consensus_seq_only": 0.7239,
+        "tier1_consensus_all": 0.7365,
+        "evidgnn_pred_ddg": 0.5723
+      },
+      "M1b_MildAcid": {
+        "n": 15,
+        "median_pH": 5.5,
+        "esm2_t30_llr": 0.1787,
+        "esm2_t33_llr": 0.3217,
+        "esmc_600m_llr": 0.2091,
+        "stabilityarc_score": 0.5094,
+        "tier1_consensus_seq_only": 0.2556,
+        "tier1_consensus_all": 0.538,
+        "evidgnn_pred_ddg": 0.538
+      },
+      "M4_ColdPasteur": {
+        "n": 36,
+        "median_pH": 6.4,
+        "esm2_t30_llr": 0.5935,
+        "esm2_t33_llr": 0.7211,
+        "esmc_600m_llr": 0.7273,
+        "stabilityarc_score": 0.0572,
+        "tier1_consensus_seq_only": 0.7524,
+        "tier1_consensus_all": 0.6328,
+        "evidgnn_pred_ddg": 0.5121
+      }
+    },
+    "Human_Lysozyme": {
+      "M0_Buffer": {
+        "n": 48,
+        "median_pH": 7.0,
+        "esm2_t30_llr": 0.6867,
+        "esm2_t33_llr": 0.7108,
+        "esmc_600m_llr": 0.683,
+        "stabilityarc_score": 0.5215,
+        "tier1_consensus_seq_only": 0.7166,
+        "tier1_consensus_all": 0.7454,
+        "evidgnn_pred_ddg": 0.65
+      },
+      "M1_AcidJuice": {
+        "n": 135,
+        "median_pH": 2.7,
+        "esm2_t30_llr": 0.5759,
+        "esm2_t33_llr": 0.5118,
+        "esmc_600m_llr": 0.441,
+        "stabilityarc_score": 0.3796,
+        "tier1_consensus_seq_only": 0.4905,
+        "tier1_consensus_all": 0.5255,
+        "evidgnn_pred_ddg": 0.566
+      }
+    }
+  },
+  "uncertainty_pruning_audit": {
+    "evidgnn_epistemic_err_spearman": 0.3014,
+    "evidgnn_epistemic_err_p": 3.178646145028788e-47,
+    "crossmodal_epistemic_err_spearman": 0.0278,
+    "crossmodal_epistemic_err_p": 0.19356661272612935,
+    "prune_evidgnn_pred_pos": {
+      "n_pred_pos_before": 457,
+      "n_pred_pos_after": 439,
+      "fpr_before": 0.6586,
+      "fpr_after": 0.6515,
+      "relative_fpr_reduction": 0.0109,
+      "uncertainty_q70_cutoff": 1.4168
+    },
+    "prune_stabilityarc_pred_pos": {
+      "n_pred_pos_before": 848,
+      "n_pred_pos_after": 791,
+      "fpr_before": 0.6557,
+      "fpr_after": 0.6523,
+      "relative_fpr_reduction": 0.0051,
+      "uncertainty_q70_cutoff": 1.4168
+    },
+    "prune_consensus_top20pct": {
+      "n_pred_pos_before": 435,
+      "n_pred_pos_after": 340,
+      "fpr_before": 0.6529,
+      "fpr_after": 0.6647,
+      "relative_fpr_reduction": -0.0181,
+      "uncertainty_q70_cutoff": 0.6485
+    }
+  },
+  "matrix_shift_paired_diagnostic": {
+    "n_paired_mutants": 173,
+    "exp_acid_vs_neutral_spearman": 0.9212,
+    "exp_sign_flip_count": 14,
+    "exp_sign_flip_rate": 0.0809,
+    "static_stabilityarc_on_neutral_spearman": 0.7579,
+    "static_stabilityarc_on_acid_spearman": 0.7103,
+    "evidgnn_ph_aware_on_acid_spearman": 0.6646,
+    "static_delta_acid_minus_neutral_pred": 0.0
+  },
+  "runtime_stats": {
+    "esm2": {
+      "esm2_t30_llr": {
+        "checkpoint": "/public/home/zhouzc/.cache/torch/hub/checkpoints/esm2_t30_150M_UR50D.pt",
+        "load_sec": 0.86,
+        "infer_sec": 9.36,
+        "total_masked_positions": 2327,
+        "total_residues_processed": 724772,
+        "throughput_res_per_sec": 77411.1,
+        "peak_vram_gb": 3.0
+      },
+      "esm2_t33_llr": {
+        "checkpoint": "/public/home/zhouzc/.cache/torch/hub/checkpoints/esm2_t33_650M_UR50D.pt",
+        "load_sec": 2.91,
+        "infer_sec": 16.85,
+        "total_masked_positions": 2327,
+        "total_residues_processed": 724772,
+        "throughput_res_per_sec": 43013.9,
+        "peak_vram_gb": 3.23
+      }
+    },
+    "esmc_and_stabilityarc_runtime": {
+      "load_sec": 0.64,
+      "infer_sec": 9.91,
+      "total_masked_positions": 2327,
+      "total_residues_processed": 724772,
+      "throughput_res_per_sec": 73102.4,
+      "peak_vram_gb": 4.22
+    },
+    "evidential_gnn_cv_sec": 15.65,
+    "not_run_models": {
+      "hyplm_flash": "NOT_RUN: requires flash-attn (not installed in ESM-Ezy/foodlysinmine_ml); Path C fallback active using cached ESM2-T33 (650M) + ESMC-600M",
+      "guesser_pretrained_madrax": "NOT_RUN: requires external Bitbucket dependency madrax==0.0.5; replaced with zero-leakage cluster_30-CV PyG FEAB-EvidentialGNN (Normal-Inverse-Gamma)",
+      "esm_if1": "NOT_RUN: fair-esm (Py3.11 foodlysinmine_ml) and torch_geometric (Py3.10 ESM-Ezy) reside in separate read-only envs"
+    }
+  }
+}

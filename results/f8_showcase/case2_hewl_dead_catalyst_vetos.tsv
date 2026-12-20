@@ -1,0 +1,7 @@
+agent_rank	record_id	mature_mutation_str	primary_target	stabilityarc_score	catalytic_dyad_intact	nac_pass	catalytic_vetoed
+26	FEAB_MUT_P00698_E53A_M1_AcidJuice	E35A	1.27	1.0205035209655762	False	False	True
+25	FEAB_MUT_P00698_E53A_M1b_MildAcid	E35A	1.6600000000000001	1.0205035209655762	False	False	True
+28	FEAB_MUT_P00698_E53H_M1_AcidJuice	E35H	-2.945	0.8968026638031006	False	False	True
+27	FEAB_MUT_P00698_E53H_M1b_MildAcid	E35H	-1.56	0.8968026638031006	False	False	True
+24	FEAB_MUT_P00698_E53Q_M1_AcidJuice	E35Q	-0.47	1.2405136823654177	False	False	True
+23	FEAB_MUT_P00698_E53Q_M1b_MildAcid	E35Q	0.48	1.2405136823654177	False	False	True

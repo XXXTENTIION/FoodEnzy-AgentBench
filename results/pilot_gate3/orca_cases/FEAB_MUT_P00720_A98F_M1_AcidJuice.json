@@ -1,0 +1,16 @@
+{
+  "status": "OK",
+  "case_id": "FEAB_MUT_P00720_A98F_M1_AcidJuice",
+  "uniprot_id": "P00720",
+  "mature_mutation_str": "A98F",
+  "matrix_id": "M1_AcidJuice",
+  "charge": 1,
+  "n_atoms": 131,
+  "e_rs_orca_eh": -3204.220902646054,
+  "e_ts_orca_eh": -3204.135844354095,
+  "dE_orca_r2scan3c_kcal": 53.375,
+  "dE_xtb_best_kcal": 50.92,
+  "abs_err_kcal": 2.455,
+  "rs_wall_sec": 300.72,
+  "ts_wall_sec": 318.14
+}

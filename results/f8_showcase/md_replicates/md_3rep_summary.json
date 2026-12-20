@@ -1,0 +1,44 @@
+[
+  {
+    "base_id": "FEAB_MUT_P00698_A49L_M4_ColdPasteur",
+    "n_reps": 3,
+    "rmsd_mean_A": 0.927,
+    "rmsd_sd_A": 0.055,
+    "cat_rmsf_mean_A": 0.513,
+    "cat_rmsf_sd_A": 0.04,
+    "hbonds_mean": 56.83,
+    "hbonds_sd": 0.74,
+    "gbsa_mean_kcal": -16.66,
+    "gbsa_sd_kcal": 6.74,
+    "lac_intrusion_mean": 0.0,
+    "lac_intrusion_sd": 0.0
+  },
+  {
+    "base_id": "FEAB_MUT_P00720_T157R_M1_AcidJuice",
+    "n_reps": 3,
+    "rmsd_mean_A": 2.173,
+    "rmsd_sd_A": 0.104,
+    "cat_rmsf_mean_A": 0.825,
+    "cat_rmsf_sd_A": 0.125,
+    "hbonds_mean": 72.56,
+    "hbonds_sd": 2.02,
+    "gbsa_mean_kcal": -22.06,
+    "gbsa_sd_kcal": 4.18,
+    "lac_intrusion_mean": 0.0,
+    "lac_intrusion_sd": 0.0
+  },
+  {
+    "base_id": "FEAB_WT_P00720_M1_AcidJuice",
+    "n_reps": 3,
+    "rmsd_mean_A": 1.081,
+    "rmsd_sd_A": 0.076,
+    "cat_rmsf_mean_A": 0.594,
+    "cat_rmsf_sd_A": 0.04,
+    "hbonds_mean": 73.48,
+    "hbonds_sd": 1.56,
+    "gbsa_mean_kcal": -25.1,
+    "gbsa_sd_kcal": 6.02,
+    "lac_intrusion_mean": 0.3086,
+    "lac_intrusion_sd": 0.5345
+  }
+]

@@ -1,0 +1,8 @@
+timestamp	item	source	status	route	detail
+2026-12-18T14:18:00	RingAvity-Benchmarks	https://github.com/RingAvity/RingAvity-Benchmarks.git	OK	direct	head=44ac5bd
+2026-12-18T14:18:10	HyPLM-Flash	https://github.com/Tencent-Hunyuan/Hyra-results.git	OK	direct	sparse=AI4Science/hyplm_flash head=c418ac7 (weights 2.61GB via GitHub Release deferred to Phase 2)
+2026-12-18T14:40:00	MetaPrefix_repo	https://github.com/huangls419/MetaPrefix.git	OK	proxy:17890	head=b8164b1
+2026-12-18T14:40:10	RingAvity_Zenodo_Meta	https://zenodo.org/api/records/24897746	OK	direct	bytes=8474 sha256=1ace920aabd23203
+2026-12-18T14:44:48	HF_StabilityArc	hf://aaronfeller/StabilityArc	OK	direct:hf-mirror	15MB code+ckpts path=/public/home/zhouzc/.cache/huggingface/hub/models--aaronfeller--StabilityArc/snapshots/485fb6e4448b0314d9141e46fe23ee1b85a5974a
+2026-12-18T15:09:11	HF_ProtGPT2	hf://nferruz/ProtGPT2	OK	direct:hf-mirror	3.0GB 10/10 files path=/public/home/zhouzc/.cache/huggingface/hub/models--nferruz--ProtGPT2/snapshots/ff981fc96771d6f6d3b6453f94772d3cb6c7b90b
+2026-12-18T15:14:10	GUESSER_repo	https://github.com/davsjob/guesser.git	DEFERRED	direct_timeout_24MB	repo bundles large data (>24MB) timed out on codeload; sparse code-only fetch scheduled for Phase 2

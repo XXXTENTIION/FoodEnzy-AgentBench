@@ -1,0 +1,6 @@
+{
+  "A1_PureLLM_LocalHF": {
+    "status": "NOT_RUN",
+    "reason": "No local instruction-tuned LLM checkpoint (e.g., Qwen2.5-7B-Instruct ~15 GB) is cached offline on codex-linux; avoided unapproved external weight download and prohibited external API calls."
+  }
+}

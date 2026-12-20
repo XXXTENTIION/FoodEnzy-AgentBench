@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+title: "FoodEnzy-AgentBench: A Leakage-Free, Multi-Scale Benchmark and Budget-Aware Physics-Grounded Agent for Food Antibacterial Enzyme Engineering"
+message: "If you use FoodEnzy-AgentBench datasets, splits, replay cache, or code in your research, please cite this software and the accompanying JCIM article."
+type: software
+version: "1.0.0"
+date-released: "2026-12-20"
+license: MIT
+authors:
+  - family-names: Zhou
+    given-names: Zhicheng
+    orcid: "https://orcid.org/0009-0001-8984-5725"
+    affiliation: "School of Food Science and Technology, State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi, Jiangsu 214122, China"
+  - family-names: Hong
+    given-names: Xinhuizi
+    affiliation: "Zhejiang Key Laboratory of Signaling Mechanisms in Tumor Progression and Intervention, School of Life Science, Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences, Hangzhou 310024, China"
+  - family-names: Wu
+    given-names: Junhao
+    orcid: "https://orcid.org/0009-0001-4825-8524"
+    affiliation: "School of Food Science and Technology, State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi, Jiangsu 214122, China"
+  - family-names: Wang
+    given-names: Zhaojun
+    affiliation: "School of Food Science and Technology, State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi, Jiangsu 214122, China"
+  - family-names: Zeng
+    given-names: Maomao
+    orcid: "https://orcid.org/0000-0001-9259-1992"
+    affiliation: "School of Food Science and Technology, State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi, Jiangsu 214122, China"
+  - family-names: He
+    given-names: Zhiyong
+    orcid: "https://orcid.org/0000-0003-3917-1686"
+    affiliation: "School of Food Science and Technology, State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi, Jiangsu 214122, China"
+  - family-names: Chen
+    given-names: Jie
+    affiliation: "School of Food Science and Technology, State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi, Jiangsu 214122, China"
+  - family-names: Chen
+    given-names: Qiuming
+    email: "chenqm@jiangnan.edu.cn"
+    orcid: "https://orcid.org/0000-0002-0780-1199"
+    affiliation: "School of Food Science and Technology, State Key Laboratory of Food Science and Resources, Jiangnan University, Wuxi, Jiangsu 214122, China"
+keywords:
+  - food antibacterial enzymes
+  - endolysin
+  - lysozyme
+  - protein language models
+  - molecular dynamics
+  - GFN2-xTB
+  - r2SCAN-3c
+  - multi-scale benchmark
+  - scientific agents

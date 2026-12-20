@@ -1,0 +1,410 @@
+# FoodEnzy-AgentBench — Workstation, Multi-Scale Physics & Benchmark Config (codex-linux)
+# Reconciled with /public/home/zhouzc/anti/AGENTS.md and live ncu-master probe (2026-12-18 14:00 CST).
+
+project:
+  name: FoodEnzy-AgentBench
+  idea_id: IDEA-20261218-05
+  user_ref_id: DEA-20261218-05
+  version: "1.0.0"
+  seed: 42
+  local_spec_dir: /Volumes/PS2000/anti/课题探索2/specs/FoodEnzy-AgentBench
+  remote_root: /public/home/zhouzc/projects/FoodEnzy-AgentBench
+  env_root_override: FEAB_PROJECT_ROOT
+  reference_workstation_rules: /public/home/zhouzc/anti/AGENTS.md
+  readonly_sibling_refs:
+    - /public/home/zhouzc/projects/FoodLysinMine-Synergy/data/raw
+    - /public/home/zhouzc/projects/FoodLysinMine-Synergy/docs/phase5_final_candidates_report.md
+
+workstation:
+  ssh_alias: codex-linux
+  snapshot_timestamp_cst: "2026-12-18T14:00:39+08:00"
+  login_node:
+    hostname: ncu-master
+    cpus: 28
+    ram_gib: 125
+    gpu: false
+    allowed_tasks:
+      - read_and_edit_code
+      - lightweight_smoke_and_validate_under_2min
+      - slurm_submit_and_monitor_via_bash_lc
+      - offline_metric_verification_and_reports
+    forbidden_tasks:
+      - gpu_inference_or_training
+      - boltz2_folding
+      - explicit_md_simulation
+      - xtb_or_orca_qm_scans
+      - heavy_cpu_jobs_over_2min
+      - bulk_download_or_unpack
+      - nohup_or_background_heavy_jobs
+      - direct_ssh_to_compute_nodes
+  storage:
+    shared_fs: /public
+    free_tb_snapshot: 1.6
+    usage_pct_snapshot: 89
+    root_tmp_fs: /tmp
+    root_tmp_free_gb_snapshot: 417
+    max_project_disk_budget_gb: 120
+    target_project_disk_gb: 45
+    md_tmp_scratch_policy: "write_raw_traj_to_node_tmp_strip_beyond_6A_and_trap_cleanup"
+    conda_user_envs_dir: /public/home/zhouzc/.conda/envs
+    torch_cache_dir: /public/home/zhouzc/.cache/torch/hub/checkpoints
+    hf_cache_dir: /public/home/zhouzc/.cache/huggingface/hub
+    boltz_cache_dir: /public/home/zhouzc/.cache/boltz
+  network:
+    policy: direct_first_bypass_broken_proxy
+    broken_login_proxy: http://127.0.0.1:17890
+    compute_boltz2_msa_proxy: http://127.0.0.1:17891  # managed internally by boltz2-slurm-job.sh
+    never_edit_bashrc: true
+    python_session_trust_env: false
+    curl_flag: "--noproxy '*'"
+    user_agent: "FoodEnzyAgentBench/1.0 (academic research)"
+    max_download_concurrency: 3
+    http_429_backoff_seconds: [20, 35, 60]
+    forbid_uploading_private_sequences_to_external_apis: true
+  slurm:
+    slurm_bin_dir: /public/software/slurm/slurm-22.05.5/bin
+    command_wrapper: "bash -lc"
+    require_explicit_time: true
+    require_explicit_mem: true
+    forbid_bare_batch_partition: true
+    gpu_partition: ncugpu
+    gpu_nodelist: ncugpu-g1
+    gpu_gres: "gpu:1"
+    gpu_model: "NVIDIA GeForce RTX 4090"
+    gpu_vram_gb: 25.39
+    gpu_host_ram_gb: 128
+    gpu_cpus: 32
+    cpu_partition: ncucpu
+    cpu_exclude_nodes:
+      - ncucpu-c5  # down* verified 2026-12-18
+    cpu_never_assume_exclusive_gpu: true
+    job_profiles:
+      gpu_ml_tier1_tier2:
+        partition: ncugpu
+        cpus_per_task: 8
+        mem: 64G
+        gres: "gpu:1"
+        time: "03:00:00"
+      gpu_boltz2_batch:
+        partition: ncugpu
+        cpus_per_task: 4
+        mem: 32G
+        gres: "gpu:1"
+        time: "04:00:00"
+        complexes_per_batch: 20
+      gpu_md_amber24_slice:
+        partition: ncugpu
+        cpus_per_task: 6
+        mem: 32G
+        gres: "gpu:1"
+        time: "05:00:00"
+        trajectories_per_slice: 4
+      cpu_xtb_scan:
+        partition: ncucpu
+        exclude: ncucpu-c5
+        cpus_per_task: 12
+        mem: 24G
+        time: "04:00:00"
+      cpu_orca_calib:
+        partition: ncucpu
+        exclude: ncucpu-c5
+        cpus_per_task: 12
+        mem: 32G
+        time: "04:00:00"
+      cpu_data_and_cluster:
+        partition: ncucpu
+        exclude: ncucpu-c5
+        cpus_per_task: 12
+        mem: 32G
+        time: "04:00:00"
+
+environments:
+  primary_dl_esm_ezy:
+    role: tier1_gnn_pyg_and_core_analysis
+    python_bin: /public/software/anaconda3/envs/ESM-Ezy/bin/python
+    python_version: "3.10.14"
+    forbid_pythonnousersite: true
+    preserve_env_vars: [PYTHONPATH, LD_LIBRARY_PATH]
+    readonly_do_not_modify: true
+  secondary_ml_quantized:
+    role: nf4_local_llm_and_py311_ml
+    python_bin: /public/home/zhouzc/.conda/envs/foodlysinmine_ml/bin/python
+    python_version: "3.11.18"
+    readonly_do_not_modify: true
+  bio_cli_readonly:
+    role: mmseqs_clustering_and_structure_dssp_foldseek
+    bin_dir: /public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin
+    verified_binaries: [mmseqs, hmmsearch, diamond, foldseek, mkdssp, cd-hit]
+    readonly_do_not_modify: true
+  boltz2_isolated:
+    role: f4_holo_apo_cofolding_and_affinity
+    slurm_wrapper: /public/home/zhouzc/bin/boltz2-slurm-job.sh
+    python_bin: /public/software/anaconda3/envs/boltz2/bin/python
+    installed_boltz_version: "2.2.1"
+    cache_dir: /public/home/zhouzc/.cache/boltz
+    readonly_do_not_modify: true
+  cluster_amber24_native:
+    role: f5_primary_gpu_explicit_food_matrix_md
+    module_name: amber24
+    bin_dir: /public/software/amber24/bin
+    gpu_md_binary: pmemd.cuda_SPFP
+    prep_binaries: [tleap, antechamber, parmchk2, pdb4amber, cpptraj.cuda, sqm]
+    packmol_bin: /public/software/anaconda3/envs/gmxMMPBSA/bin/packmol
+    mmpbsa_bin: /public/software/anaconda3/envs/gmxMMPBSA/bin/gmx_MMPBSA
+  cluster_orca_native:
+    role: f6_dft_r2scan3c_calibration_spotcheck
+    module_name: orca-5.0.4
+    orca_bin: /public/software/orca-5.0.4/orca
+  foodenzy_phys_isolated:
+    role: xtb_openmm_propka_rdkit_mdtraj_and_agent_schema
+    requires_user_approval_before_create: true
+    prefix: /public/home/zhouzc/.conda/envs/foodenzy_phys
+    python_version: "3.11"
+    if_not_installed_policy: "report NOT_RUN with exact reason; never fabricate outputs"
+    conda_packages:
+      - xtb>=6.7.1
+      - openmm>=8.1
+      - pdbfixer
+      - rdkit
+      - mdtraj
+      - mdanalysis
+      - pyarrow
+      - pydantic>=2.7
+      - jsonschema
+      - pytest
+    pip_packages:
+      - propka
+      - peft
+      - einops
+
+models:
+  hyplm_flash:
+    role: tier1_fast_zeroshot_scoring
+    source_repo: "https://github.com/Tencent-Hunyuan/Hyra-results"
+    subpath: "AI4Science/hyplm_flash"
+    params_m: 650
+    fallback_order:
+      - path_a_official_int8_fused_rtx4090
+      - path_b_pytorch_fp16_eager_sdpa
+      - path_c_cached_esmc600m_and_esm2_t33_primary
+  esmc_600m:
+    role: stabilityarc_backbone_and_tier1_baseline
+    hf_cache_dir: /public/home/zhouzc/.cache/huggingface/hub/models--EvolutionaryScale--esmc-600m-2024-12
+    precision: bf16
+    pre_cached: true
+  stability_arc:
+    role: tier1_cross_protein_Lx20_stability_prior
+    github_repo: "https://github.com/AaronFeller/StabilityArc.git"
+    hf_repo_id: "aaronfeller/StabilityArc"
+    backbone: esmc_600m
+  guesser:
+    role: tier1_evidential_gnn_ddg_and_epistemic_uncertainty
+    github_repo: "https://github.com/davsjob/guesser.git"
+    epistemic_prune_quantile: 0.70
+  esm2_t33:
+    role: tier1_reference_baseline
+    local_checkpoint: /public/home/zhouzc/.cache/torch/hub/checkpoints/esm2_t33_650M_UR50D.pt
+    pre_cached: true
+  esm_if1:
+    role: structural_inverse_folding_prior
+    local_checkpoint: /public/home/zhouzc/.cache/torch/hub/checkpoints/esm_if1_gvp4_t16_142M_UR50.pt
+    pre_cached: true
+  metaprefix:
+    role: tier2_fewshot_imbalanced_adaptation_and_tail_generation
+    github_repo: "https://github.com/huangls419/MetaPrefix.git"
+    backbone_hf_id: "nferruz/ProtGPT2"
+    stage1_method: "SBS-MAML"
+    stage2_method: "FOMAML"
+    k_shot_grid: [5, 10, 20]
+    eval_seeds: [42, 43, 44, 45, 46]
+    inner_steps: 5
+    max_vram_gb: 16.0
+  local_open_llm:
+    role: f7_zero_egress_a1_and_a3_planner
+    hf_repo_id: "Qwen/Qwen2.5-7B-Instruct"
+    quantization: "bnb_nf4_4bit"
+    temperature: 0.0
+    max_vram_gb: 8.5
+    allow_external_api_on_private_data: false
+
+canonical_substrates:
+  pg_muramidase_core:
+    label: "GlcNAc-beta(1,4)-MurNAc-L-Ala-D-iGln (PG disaccharide-dipeptide core)"
+    target_classes: [Endolysin_GH24, Endolysin_GH25, Lysozyme_GH22]
+    scissile_bond: "glycosidic_C1_O4"
+    nac_dist_nu_max_A: 3.8
+    nac_dist_acid_max_A: 3.5
+    boltz2_use_affinity: true
+  pg_amidase_core:
+    label: "MurNAc-L-Ala-D-iGln-L-Lys (PG amide core)"
+    target_classes: [Endolysin_Amidase, Endolysin_CHAP]
+    scissile_bond: "amide_C_N_MurNAc_Ala"
+    nac_dist_nu_max_A: 3.6
+    nac_dist_acid_max_A: 3.5
+    boltz2_use_affinity: true
+  pentaglycine:
+    label: "Gly-Gly-Gly-Gly-Gly (S. aureus cross-bridge mimic)"
+    smiles: "NCC(=O)NCC(=O)NCC(=O)NCC(=O)NCC(=O)O"
+    target_classes: [Lysostaphin_M23, Endolysin_CHAP_Staph]
+    scissile_bond: "peptide_Gly2_Gly3"
+    nac_dist_nu_max_A: 3.6
+    nac_dist_acid_max_A: 3.5
+    boltz2_use_affinity: true
+  chitotetraose:
+    label: "(GlcNAc)4 chitin oligomer"
+    target_classes: [Chitinase_GH18, Chitinase_GH19]
+    scissile_bond: "glycosidic_subsite_m1_p1"
+    nac_dist_nu_max_A: 3.8
+    nac_dist_acid_max_A: 3.5
+    boltz2_use_affinity: true
+  c8_hsl:
+    label: "N-octanoyl-L-homoserine lactone (C8-HSL)"
+    smiles: "CCCCCCCC(=O)N[C@@H]1CCOC1=O"
+    target_classes: [QQ_Lactonase]
+    cofactor_ions: ["ZN", "ZN"]
+    scissile_bond: "lactone_C1_O2"
+    nac_dist_nu_max_A: 3.4
+    nac_dist_acid_max_A: 3.5
+    boltz2_use_affinity: true
+
+explicit_food_matrices:
+  force_fields:
+    primary_engine: amber24_pmemd_cuda
+    portable_oss_engine: openmm8
+    protein_ff: ff19SB
+    water_model: OPC
+    ligand_cosolvent_ff: GAFF2_AM1BCC
+    divalent_ca_model: "Li-Merz_12_6_4_or_HFE_OPC"
+    protonation_tool: propka3
+    box_padding_A: 12.0
+    timestep_fs: 2.0
+    equilibration_nvt_ps: 100
+    equilibration_npt_ps: 500
+    production_ns: 15.0
+    extended_disputed_ns: 30.0
+    save_stripped_stride_ps: 10.0
+    keep_solvent_shell_A: 6.0
+    full_solvent_nac_snapshots_for_xtb: 5
+  recipes:
+    M0_Buffer:
+      description: "Neutral laboratory buffer baseline"
+      pH: 7.0
+      temp_K: 298.15
+      NaCl_mM: 150
+      CaCl2_mM: 0
+      cosolvents: []
+    M1_AcidJuice:
+      description: "Acidic fruit juice / yogurt / fermented food matrix"
+      pH: 4.0
+      temp_K: 298.15
+      NaCl_mM: 50
+      CaCl2_mM: 0
+      cosolvents:
+        - name: "L-lactic_acid_neutral"
+          smiles: "C[C@@H](O)C(=O)O"
+          concentration_mM: 42.0   # pKa 3.86 at pH 4.0 -> 42% neutral HLA
+        - name: "L-lactate_anion"
+          smiles: "C[C@@H](O)C(=O)[O-]"
+          concentration_mM: 58.0   # pKa 3.86 at pH 4.0 -> 58% anionic LAC-
+    M2_HighSalt:
+      description: "High-salt brined/cured/seafood matrix"
+      pH: 6.0
+      temp_K: 298.15
+      NaCl_mM: 1000
+      CaCl2_mM: 0
+      cosolvents: []
+    M3_DairyCa:
+      description: "Dairy high-calcium ionic competition matrix"
+      pH: 6.6
+      temp_K: 298.15
+      cold_temp_K: 277.15
+      NaCl_mM: 150
+      CaCl2_mM: 30
+      cosolvents: []
+    M4_ColdPasteur:
+      description: "Dual-temperature cold-chain (4 C) vs thermal stress (65 C)"
+      pH: 6.5
+      temp_cold_K: 277.15
+      temp_heat_K: 338.15
+      NaCl_mM: 150
+      CaCl2_mM: 0
+      cosolvents: []
+    M5_Polyphenol:
+      description: "Optional polyphenol-rich fruit/tea stress track"
+      optional_stress_track: true
+      pH: 4.5
+      temp_K: 298.15
+      NaCl_mM: 50
+      CaCl2_mM: 0
+      cosolvents:
+        - name: "L-lactate_buffer_total"
+          concentration_mM: 100.0
+        - name: "catechin"
+          smiles: "O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1"
+          concentration_mM: 10.0
+
+qm_xtb_protocol:
+  method: "GFN2-xTB"
+  implicit_solvent: "--alpb water"
+  cluster_atom_count_range: [120, 220]
+  first_shell_water_cutoff_A: 4.0
+  snapshots_per_variant_matrix: 3
+  freeze_boundary_ca: true
+  require_even_electron_validation: true
+  scan_steps: 14
+  orca_calibration:
+    enabled: true
+    method_line: "! r2SCAN-3c CPCM(Water) TightSCF"
+    pilot_calibration_samples: 12
+
+anti_leakage_and_gates:
+  clustering:
+    tool: mmseqs2
+    min_seq_id: 0.30
+    coverage: 0.80
+    cov_mode: 0
+  splits:
+    - S30_5Fold_CV_plus_20pct_Holdout
+    - LOEO_Family_Holdout
+    - LOMO_Matrix_DomainShift
+    - LOPO_Scarce_Pathogen_FewShot
+  bootstrap:
+    unit: cluster_30
+    resamples: 2000
+    seed: 42
+    ci_level: 0.95
+  agent_budget_per_enzyme_task:
+    max_boltz2_calls: 20
+    max_md_15ns_runs: 15
+    max_xtb_scans: 15
+    max_gpu_hours: 20.0
+    max_cpu_hours: 6.0
+  gate_thresholds:
+    gate0_amber_openmm_backbone_rmsd_diff_max_A: 0.30
+    gate1_max_cross_split_identity: 0.30
+    gate2_tier1_proteingym_spearman_min: 0.65
+    gate2_guesser_uncertainty_error_rho_min: 0.25
+    gate2_uncertainty_pruning_fpr_reduction_min: 0.20
+    gate2_metaprefix_k10_delta_spearman_min: 0.08
+    gate2_metaprefix_k10_delta_auprc_min: 0.10
+    gate2_metaprefix_gen_min_plddt: 80.0
+    gate2_metaprefix_gen_max_seq_id: 0.40
+    gate3_pilot_complexes: 30
+    gate3_physics_delta_recall10_min: 0.10
+    gate3_physics_delta_spearman_min: 0.12
+    gate3_xtb_vs_orca_spearman_min: 0.65
+    gate4_agent_gpu_hour_saving_vs_static_min: 0.30
+    gate4_agent_delta_recall10_same_budget_min: 0.08
+    gate4_tool_schema_validity_min: 0.98
+    gate4_unsupported_claim_hallucination_max: 0.00
+    gate4_offline_recompute_tol: 1.0e-6
+
+governance:
+  default_no_commit_or_push: true
+  forbid_force_push: true
+  require_task_card_per_topic: true
+  require_sacct_completed_exit_0_0: true
+  never_cite_failed_job_artifacts: true
+  require_offline_metric_recompute: true
+  require_explicit_not_run_for_missing_tools: true
+  forbid_external_upload_of_private_data: true

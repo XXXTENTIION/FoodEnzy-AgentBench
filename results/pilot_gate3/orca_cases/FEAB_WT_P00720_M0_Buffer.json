@@ -1,0 +1,16 @@
+{
+  "status": "OK",
+  "case_id": "FEAB_WT_P00720_M0_Buffer",
+  "uniprot_id": "P00720",
+  "mature_mutation_str": "WT",
+  "matrix_id": "M0_Buffer",
+  "charge": -2,
+  "n_atoms": 119,
+  "e_rs_orca_eh": -3034.579439448341,
+  "e_ts_orca_eh": -3034.527158366967,
+  "dE_orca_r2scan3c_kcal": 32.807,
+  "dE_xtb_best_kcal": 41.995,
+  "abs_err_kcal": 9.188,
+  "rs_wall_sec": 277.93,
+  "ts_wall_sec": 293.34
+}

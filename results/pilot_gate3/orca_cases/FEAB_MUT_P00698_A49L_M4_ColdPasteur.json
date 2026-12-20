@@ -1,0 +1,16 @@
+{
+  "status": "OK",
+  "case_id": "FEAB_MUT_P00698_A49L_M4_ColdPasteur",
+  "uniprot_id": "P00698",
+  "mature_mutation_str": "A31L",
+  "matrix_id": "M4_ColdPasteur",
+  "charge": -2,
+  "n_atoms": 110,
+  "e_rs_orca_eh": -2974.72918884535,
+  "e_ts_orca_eh": -2974.665756852331,
+  "dE_orca_r2scan3c_kcal": 39.804,
+  "dE_xtb_best_kcal": 41.082,
+  "abs_err_kcal": 1.278,
+  "rs_wall_sec": 284.42,
+  "ts_wall_sec": 290.1
+}

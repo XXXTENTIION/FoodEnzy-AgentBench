@@ -1,0 +1,6 @@
+agent_rank	record_id	mature_mutation_str	pH	primary_target	tier1_consensus_all	ptm	iptm	iso_pH_propka_ddg_stab_b2	core_backbone_rmsd_A	gbsa_dG_bind_kcal	lactate_intrusion_rate	xtb_dE_mean_kcal	dE_orca_r2scan3c_kcal
+1	FEAB_MUT_P00720_A82P_M1_AcidJuice	A82P	2.0	0.3	1.4436509756041602	0.9646	0.8891	2.535					
+2	FEAB_MUT_P00720_I3L_M1_AcidJuice	I3L	2.5	0.9	1.42437099896752	0.9428	0.7921	0.7505	1.1887	-22.565	0.28	52.535	
+3	FEAB_MUT_P00720_K48A_M1_AcidJuice	K48A	3.0	-0.32	1.0688496844312707	0.9551	0.8447	2.1219					
+4	FEAB_MUT_P00720_D92N_M1_AcidJuice	D92N	2.0	-0.6000000000000001	0.8621705690456647	0.945	0.7968	-1.2404					
+5	FEAB_MUT_P00720_K60H_M1_AcidJuice	K60H	2.0	-0.55	0.5336947743944961	0.9483	0.806	1.5145					

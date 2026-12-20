@@ -1,0 +1,244 @@
+{
+  "gate": "Gate_3_Pilot",
+  "verdict": "CONDITIONAL_GO",
+  "criteria": {
+    "all_35_md_35_xtb_25_boltz2_12_orca_complete": true,
+    "orca_r2scan3c_spearman_ge_070": false,
+    "multiscale_or_matrix_signal_present": true
+  },
+  "counts": {
+    "pilot_pairs": 30,
+    "boltz2_complexes": 25,
+    "md_cases_ok": 35,
+    "xtb_cases_ok": 35,
+    "orca_cases_ok": 12
+  },
+  "overall_metrics": {
+    "StabilityArc_ZeroShot": {
+      "spearman": 0.6937,
+      "p_value": 2.134279879870635e-05,
+      "ndcg10": 0.7579,
+      "recall10": 0.6
+    },
+    "Tier1_Consensus_Static": {
+      "spearman": 0.7487,
+      "p_value": 1.9513916445158653e-06,
+      "ndcg10": 0.8656,
+      "recall10": 0.5
+    },
+    "Boltz2_HoloApo_ZS": {
+      "spearman": -0.0761,
+      "p_value": 0.6894524185374363,
+      "ndcg10": 0.5392,
+      "recall10": 0.4
+    },
+    "Matrix_PROPKA_MD_ZS": {
+      "spearman": 0.1051,
+      "p_value": 0.5805359220723195,
+      "ndcg10": 0.6004,
+      "recall10": 0.3
+    },
+    "Multiscale_ZeroShot": {
+      "spearman": 0.7364,
+      "p_value": 3.497721491690556e-06,
+      "ndcg10": 0.8553,
+      "recall10": 0.4
+    },
+    "Multiscale_LOOCV_Ridge": {
+      "spearman": 0.7242,
+      "p_value": 6.071702709703639e-06,
+      "ndcg10": 0.7838,
+      "recall10": 0.6
+    }
+  },
+  "bootstrap_multiscale_zs_vs_tier1": {
+    "rho_new": 0.7364,
+    "rho_base": 0.7487,
+    "delta_rho": -0.0123,
+    "ci95": [
+      -0.1667,
+      0.1445
+    ],
+    "p_one_sided": 0.578
+  },
+  "bootstrap_multiscale_loocv_vs_tier1": {
+    "rho_new": 0.7242,
+    "rho_base": 0.7487,
+    "delta_rho": -0.0245,
+    "ci95": [
+      -0.2959,
+      0.2257
+    ],
+    "p_one_sided": 0.574
+  },
+  "strata_metrics": {
+    "P00698_M1_AcidJuice": {
+      "n": 4,
+      "StabilityArc_ZeroShot": 0.8,
+      "Tier1_Consensus_Static": 0.8,
+      "Boltz2_HoloApo_ZS": -0.4,
+      "Matrix_PROPKA_MD_ZS": -0.4,
+      "Multiscale_ZeroShot": 0.8,
+      "Multiscale_LOOCV_Ridge": 1.0
+    },
+    "P00698_M4_ColdPasteur": {
+      "n": 6,
+      "StabilityArc_ZeroShot": 1.0,
+      "Tier1_Consensus_Static": 1.0,
+      "Boltz2_HoloApo_ZS": -0.3714,
+      "Matrix_PROPKA_MD_ZS": -0.2,
+      "Multiscale_ZeroShot": 0.7714,
+      "Multiscale_LOOCV_Ridge": 0.9429
+    },
+    "P00720_M0_Buffer": {
+      "n": 6,
+      "StabilityArc_ZeroShot": 0.7143,
+      "Tier1_Consensus_Static": 0.6,
+      "Boltz2_HoloApo_ZS": -0.2571,
+      "Matrix_PROPKA_MD_ZS": -0.6571,
+      "Multiscale_ZeroShot": -0.0857,
+      "Multiscale_LOOCV_Ridge": 0.1429
+    },
+    "P00720_M1_AcidJuice": {
+      "n": 12,
+      "StabilityArc_ZeroShot": 0.7846,
+      "Tier1_Consensus_Static": 0.5359,
+      "Boltz2_HoloApo_ZS": -0.1926,
+      "Matrix_PROPKA_MD_ZS": -0.0595,
+      "Multiscale_ZeroShot": 0.7321,
+      "Multiscale_LOOCV_Ridge": 0.8511
+    }
+  },
+  "acid_neutral_pair_audit": [
+    {
+      "mutation": "T157R",
+      "is_exp_sign_flip": true,
+      "exp_M1": -0.6,
+      "exp_M0": 0.7,
+      "exp_shift_M1_minus_M0": -1.3,
+      "tier1_shift": 0.0,
+      "iso_pH_propka_shift": -2.734,
+      "matrix_md_shift": -1.6797,
+      "multiscale_shift": -0.9838,
+      "iso_propka_sign_match": true,
+      "multiscale_sign_match": true
+    },
+    {
+      "mutation": "T115E",
+      "is_exp_sign_flip": true,
+      "exp_M1": -0.35,
+      "exp_M0": 0.3,
+      "exp_shift_M1_minus_M0": -0.65,
+      "tier1_shift": 0.0,
+      "iso_pH_propka_shift": -0.201,
+      "matrix_md_shift": -0.627,
+      "multiscale_shift": -0.3433,
+      "iso_propka_sign_match": true,
+      "multiscale_sign_match": true
+    },
+    {
+      "mutation": "N144H",
+      "is_exp_sign_flip": true,
+      "exp_M1": -0.35,
+      "exp_M0": 0.1,
+      "exp_shift_M1_minus_M0": -0.45,
+      "tier1_shift": 0.0,
+      "iso_pH_propka_shift": -1.09,
+      "matrix_md_shift": -2.0664,
+      "multiscale_shift": -1.1457,
+      "iso_propka_sign_match": true,
+      "multiscale_sign_match": true
+    },
+    {
+      "mutation": "S117A",
+      "is_exp_sign_flip": false,
+      "exp_M1": 1.285,
+      "exp_M0": 1.2,
+      "exp_shift_M1_minus_M0": 0.085,
+      "tier1_shift": 0.0,
+      "iso_pH_propka_shift": -0.136,
+      "matrix_md_shift": -0.5936,
+      "multiscale_shift": -0.3893,
+      "iso_propka_sign_match": false,
+      "multiscale_sign_match": false
+    },
+    {
+      "mutation": "E108V",
+      "is_exp_sign_flip": false,
+      "exp_M1": 1.2,
+      "exp_M0": 1.1,
+      "exp_shift_M1_minus_M0": 0.1,
+      "tier1_shift": 0.0,
+      "iso_pH_propka_shift": 0.71,
+      "matrix_md_shift": 0.4384,
+      "multiscale_shift": 0.3055,
+      "iso_propka_sign_match": true,
+      "multiscale_sign_match": true
+    },
+    {
+      "mutation": "I3W",
+      "is_exp_sign_flip": false,
+      "exp_M1": -16.4,
+      "exp_M0": -2.8,
+      "exp_shift_M1_minus_M0": -13.6,
+      "tier1_shift": 0.0,
+      "iso_pH_propka_shift": -1.096,
+      "matrix_md_shift": -1.3846,
+      "multiscale_shift": -0.7498,
+      "iso_propka_sign_match": true,
+      "multiscale_sign_match": true
+    }
+  ],
+  "sign_flip_resolution": {
+    "n_exp_sign_flips": 3,
+    "tier1_static_resolved": 0,
+    "iso_pH_propka_resolved": 3,
+    "multiscale_resolved": 3,
+    "all_6_pair_shift_spearman_iso_propka": 0.8857,
+    "all_6_pair_shift_p_iso_propka": 0.0188,
+    "all_6_pair_shift_spearman_multiscale": 0.4857
+  },
+  "catalytic_tradeoff_audit": [
+    {
+      "record_id": "FEAB_MUT_P00698_E53H_M1_AcidJuice",
+      "mutation": "E35H",
+      "matrix_id": "M1_AcidJuice",
+      "exp_stability": -2.945,
+      "stabilityarc_score": 0.897,
+      "boltz2_nac_pass": false,
+      "md_nac_frac_55": 0.0,
+      "catalytic_dyad_intact": false,
+      "flagged_catalytic_loss": true
+    },
+    {
+      "record_id": "FEAB_MUT_P00698_E53A_M1_AcidJuice",
+      "mutation": "E35A",
+      "matrix_id": "M1_AcidJuice",
+      "exp_stability": 1.27,
+      "stabilityarc_score": 1.021,
+      "boltz2_nac_pass": false,
+      "md_nac_frac_55": 0.0,
+      "catalytic_dyad_intact": false,
+      "flagged_catalytic_loss": true
+    },
+    {
+      "record_id": "FEAB_MUT_P00698_E53A_M0_Buffer",
+      "mutation": "E35A",
+      "matrix_id": "M0_Buffer",
+      "exp_stability": 1.2,
+      "stabilityarc_score": 1.021,
+      "boltz2_nac_pass": false,
+      "md_nac_frac_55": 0.0,
+      "catalytic_dyad_intact": false,
+      "flagged_catalytic_loss": true
+    }
+  ],
+  "orca_calibration": {
+    "n_orca_cases": 12,
+    "spearman_rho": 0.6294,
+    "spearman_p": 0.02831967129576002,
+    "raw_mae_kcal": 5.093,
+    "relative_ddE_mae_kcal": 4.279,
+    "gate3_calib_pass_rho_ge_070": false
+  }
+}

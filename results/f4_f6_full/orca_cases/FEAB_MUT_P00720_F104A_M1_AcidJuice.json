@@ -1,0 +1,17 @@
+{
+  "status": "OK",
+  "orca_batch": "phase5_f6_top15",
+  "case_id": "FEAB_MUT_P00720_F104A_M1_AcidJuice",
+  "uniprot_id": "P00720",
+  "mature_mutation_str": "F104A",
+  "matrix_id": "M1_AcidJuice",
+  "charge": 1,
+  "n_atoms": 131,
+  "e_rs_orca_eh": -3204.211148695356,
+  "e_ts_orca_eh": -3204.136971170847,
+  "dE_orca_r2scan3c_kcal": 46.547,
+  "dE_xtb_best_kcal": 51.339,
+  "abs_err_kcal": 4.792,
+  "rs_wall_sec": 290.66,
+  "ts_wall_sec": 333.46
+}

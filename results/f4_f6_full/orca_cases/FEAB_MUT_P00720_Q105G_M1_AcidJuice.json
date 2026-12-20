@@ -1,0 +1,17 @@
+{
+  "status": "OK",
+  "orca_batch": "phase5_f6_top15",
+  "case_id": "FEAB_MUT_P00720_Q105G_M1_AcidJuice",
+  "uniprot_id": "P00720",
+  "mature_mutation_str": "Q105G",
+  "matrix_id": "M1_AcidJuice",
+  "charge": 0,
+  "n_atoms": 123,
+  "e_rs_orca_eh": -3148.867885302666,
+  "e_ts_orca_eh": -3148.805653913622,
+  "dE_orca_r2scan3c_kcal": 39.051,
+  "dE_xtb_best_kcal": 35.662,
+  "abs_err_kcal": 3.389,
+  "rs_wall_sec": 267.1,
+  "ts_wall_sec": 297.73
+}

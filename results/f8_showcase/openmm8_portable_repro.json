@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "engine": "OpenMM 8.2 CUDA (portable, zero Amber license required)",
+  "pdb_input": "/public/home/zhouzc/projects/FoodEnzy-AgentBench/data/raw/wt_structures/ea7f51ffbb3c5f68_P00720.pdb",
+  "pH": 4.0,
+  "temp_K": 298.15,
+  "n_atoms": 34841,
+  "n_steps": 5000,
+  "sim_ps": 10.0,
+  "pe_after_min_kcal": -152227.5,
+  "pe_after_10ps_kcal": -137831.09,
+  "md_10ps_sec": 0.97,
+  "est_ns_per_day": 890.7,
+  "total_wall_sec": 7.19
+}

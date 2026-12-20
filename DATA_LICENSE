@@ -1,0 +1,21 @@
+Data License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+All curated benchmark datasets (data/curated/*.parquet), connected-component
+MMseqs2 zero-leakage splits (data/splits/*.parquet), the frozen 1,190-entry
+F7 AgentBench tool-replay cache (results/replay_cache/index.parquet), and
+benchmark summary tables (results/**) created for FoodEnzy-AgentBench are
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0):
+
+    https://creativecommons.org/licenses/by/4.0/
+
+You are free to share (copy and redistribute) and adapt (remix, transform, and
+build upon) these benchmark datasets for any purpose, provided you give
+appropriate credit to FoodEnzy-AgentBench and the underlying primary databases
+(ProteinGym, FireProtDB, GRAMPA, and cited thermodynamic literature).
+
+Note on Upstream Tools & Weights:
+Upstream model weights (ESM-2, ESMC-600M, StabilityArc, ProtGPT2, Boltz-2.2.1)
+and third-party simulation packages (Amber24/AmberTools, OpenMM 8, xtb, ORCA 5,
+PROPKA3, MMseqs2) are not redistributed in this repository and remain governed
+by their respective upstream licenses.

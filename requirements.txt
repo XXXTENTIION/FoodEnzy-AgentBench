@@ -1,0 +1,13 @@
+# Core offline benchmark, replay evaluation, and verification dependencies
+numpy>=1.24
+pandas>=2.0
+pyarrow>=14.0
+scipy>=1.11
+scikit-learn>=1.3
+pyyaml>=6.0
+biopython>=1.81
+matplotlib>=3.8
+pytest>=7.4
+
+# Optional physics & ML engines (install separately for full HPC recomputation):
+# torch, torch-geometric, transformers, esm, boltz, propka, openmm, pdbfixer, MDAnalysis, xtb

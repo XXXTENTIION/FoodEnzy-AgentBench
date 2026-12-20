@@ -1,0 +1,17 @@
+{
+  "status": "OK",
+  "orca_batch": "phase5_f6_top15",
+  "case_id": "FEAB_MUT_P00698_T58I_M4_ColdPasteur",
+  "uniprot_id": "P00698",
+  "mature_mutation_str": "T40I",
+  "matrix_id": "M4_ColdPasteur",
+  "charge": -2,
+  "n_atoms": 110,
+  "e_rs_orca_eh": -2974.727362152945,
+  "e_ts_orca_eh": -2974.648885975177,
+  "dE_orca_r2scan3c_kcal": 49.245,
+  "dE_xtb_best_kcal": 48.106,
+  "abs_err_kcal": 1.139,
+  "rs_wall_sec": 286.15,
+  "ts_wall_sec": 335.86
+}

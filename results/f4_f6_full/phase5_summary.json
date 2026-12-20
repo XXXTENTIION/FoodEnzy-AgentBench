@@ -1,0 +1,172 @@
+{
+  "phase": "Phase_5_F4_F6_Full",
+  "counts": {
+    "master_records": 340,
+    "boltz2_holo_apo_complexes": 155,
+    "propka_exact_isoph_records": 340,
+    "explicit_matrix_md_total": 92,
+    "explicit_matrix_md_variants": 85,
+    "xtb_total": 92,
+    "orca_r2scan3c_total": 27,
+    "catalytic_dyad_broken_flagged": 9,
+    "boltz2_nac_failed_flagged": 45
+  },
+  "strata_spearman": {
+    "P00698_M0_Buffer": {
+      "n": 54,
+      "n_md": 2,
+      "StabilityArc": 0.3698,
+      "Tier1_Static": 0.7365,
+      "Boltz2_pTM": 0.1523,
+      "iso_pH_PROPKA": 0.1376,
+      "Tier1_plus_PROPKA": 0.7255,
+      "Adaptive_Multiscale": 0.7227
+    },
+    "P00698_M1_AcidJuice": {
+      "n": 13,
+      "n_md": 4,
+      "StabilityArc": 0.2253,
+      "Tier1_Static": 0.5659,
+      "Boltz2_pTM": 0.0083,
+      "iso_pH_PROPKA": 0.1099,
+      "Tier1_plus_PROPKA": 0.5824,
+      "Adaptive_Multiscale": 0.5824
+    },
+    "P00698_M1b_MildAcid": {
+      "n": 15,
+      "n_md": 0,
+      "StabilityArc": 0.5094,
+      "Tier1_Static": 0.538,
+      "Boltz2_pTM": -0.043,
+      "iso_pH_PROPKA": 0.2449,
+      "Tier1_plus_PROPKA": 0.6166,
+      "Adaptive_Multiscale": 0.613
+    },
+    "P00698_M4_ColdPasteur": {
+      "n": 36,
+      "n_md": 36,
+      "StabilityArc": 0.0572,
+      "Tier1_Static": 0.6328,
+      "Boltz2_pTM": 0.2018,
+      "iso_pH_PROPKA": 0.1185,
+      "Tier1_plus_PROPKA": 0.6079,
+      "Adaptive_Multiscale": 0.6146
+    },
+    "P00720_M0_Buffer": {
+      "n": 47,
+      "n_md": 12,
+      "StabilityArc": 0.771,
+      "Tier1_Static": 0.7499,
+      "Boltz2_pTM": 0.2372,
+      "iso_pH_PROPKA": 0.1316,
+      "Tier1_plus_PROPKA": 0.7414,
+      "Adaptive_Multiscale": 0.7429
+    },
+    "P00720_M1_AcidJuice": {
+      "n": 56,
+      "n_md": 21,
+      "StabilityArc": 0.727,
+      "Tier1_Static": 0.7137,
+      "Boltz2_pTM": 0.0927,
+      "iso_pH_PROPKA": -0.0256,
+      "Tier1_plus_PROPKA": 0.6418,
+      "Adaptive_Multiscale": 0.6559
+    },
+    "P00720_M1b_MildAcid": {
+      "n": 28,
+      "n_md": 0,
+      "StabilityArc": 0.7911,
+      "Tier1_Static": 0.7369,
+      "Boltz2_pTM": 0.2811,
+      "iso_pH_PROPKA": 0.1955,
+      "Tier1_plus_PROPKA": 0.5998,
+      "Adaptive_Multiscale": 0.5823
+    },
+    "P00720_M4_ColdPasteur": {
+      "n": 31,
+      "n_md": 0,
+      "StabilityArc": 0.8739,
+      "Tier1_Static": 0.8374,
+      "Boltz2_pTM": 0.264,
+      "iso_pH_PROPKA": 0.3921,
+      "Tier1_plus_PROPKA": 0.8376,
+      "Adaptive_Multiscale": 0.8376
+    },
+    "P61626_M0_Buffer": {
+      "n": 30,
+      "n_md": 5,
+      "StabilityArc": 0.5571,
+      "Tier1_Static": 0.6951,
+      "Boltz2_pTM": 0.1052,
+      "iso_pH_PROPKA": -0.1215,
+      "Tier1_plus_PROPKA": 0.6982,
+      "Adaptive_Multiscale": 0.7405
+    },
+    "P61626_M1_AcidJuice": {
+      "n": 30,
+      "n_md": 5,
+      "StabilityArc": 0.4769,
+      "Tier1_Static": 0.5217,
+      "Boltz2_pTM": 0.1645,
+      "iso_pH_PROPKA": -0.2152,
+      "Tier1_plus_PROPKA": 0.5179,
+      "Adaptive_Multiscale": 0.5085
+    }
+  },
+  "paired_acid_neutral_audit": {
+    "n_total_pairs": 79,
+    "all_pairs_spearman_iso_propka": 0.3382,
+    "all_pairs_p_iso_propka": 0.0022997740343790644,
+    "n_sign_flips": 8,
+    "sign_flips_propka_dir_ok": 6,
+    "by_enzyme": {
+      "P00698": {
+        "n_pairs": 6,
+        "spearman": 0.4857,
+        "p_value": 0.3287230320699709,
+        "n_flips": 2,
+        "flips_ok": 1
+      },
+      "P00720": {
+        "n_pairs": 43,
+        "spearman": 0.315,
+        "p_value": 0.039622446189752664,
+        "n_flips": 3,
+        "flips_ok": 3
+      },
+      "P61626": {
+        "n_pairs": 30,
+        "spearman": 0.2657,
+        "p_value": 0.15591000679172184,
+        "n_flips": 3,
+        "flips_ok": 2
+      }
+    }
+  },
+  "hewl_m4_coldpasteur_36_audit": {
+    "n": 36,
+    "n_md_ok": 36,
+    "StabilityArc_spearman": 0.0572,
+    "Tier1_Consensus_spearman": 0.6328,
+    "Boltz2_pTM_spearman": 0.2018,
+    "Boltz2_ipTM_spearman": 0.1301,
+    "MD_delta_rmsd_spearman": 0.0251,
+    "MD_delta_hbonds_spearman": -0.0124,
+    "MD_gbsa_rec_spearman": -0.1395,
+    "Adaptive_Multiscale_spearman": 0.6146
+  },
+  "orca_27_calibration": {
+    "n_orca_total": 27,
+    "by_enzyme": {
+      "P00720": 13,
+      "P00698": 9,
+      "P61626": 5
+    },
+    "spearman_rho": 0.4725,
+    "spearman_p": 0.0128143632713537,
+    "pearson_r": 0.5356,
+    "pearson_p": 0.00398397688358645,
+    "raw_mae_kcal": 4.835,
+    "relative_ddE_mae_kcal": 4.705
+  }
+}

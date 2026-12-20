@@ -1,0 +1,39 @@
+# OS / macOS / ExFAT metadata
+.DS_Store
+._*
+Thumbs.db
+__MACOSX/
+
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Heavy local caches, raw trajectories, & third-party weights (not tracked in Git)
+data/raw/
+data/features/
+data/boltz2/
+data/md_trajectories/
+data/xtb/
+models/
+third_party/
+*.nc
+*.dcd
+*.xtc
+*.rst7
+*.inpcrd
+*.prmtop
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# HPC logs & job scripts
+logs/
+*.log
+*.out
+*.err
+*.sbatch

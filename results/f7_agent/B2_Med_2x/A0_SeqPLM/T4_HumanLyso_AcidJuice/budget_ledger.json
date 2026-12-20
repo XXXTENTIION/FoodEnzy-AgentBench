@@ -1,0 +1,20 @@
+{
+  "limits": {
+    "max_boltz2": 40,
+    "max_md": 15,
+    "max_xtb": 15,
+    "max_gpu_hours": 2.0,
+    "max_cpu_hours": 6.0
+  },
+  "used": {
+    "plm_calls": 30,
+    "unc_calls": 0,
+    "boltz2_calls": 0,
+    "md_calls": 0,
+    "xtb_calls": 0,
+    "gpu_hours_used": 0.00042,
+    "cpu_hours_used": 0.0,
+    "budget_rejected_calls": 0
+  },
+  "within_budget": true
+}

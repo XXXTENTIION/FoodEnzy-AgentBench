@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-12-18T15:45:19",
+  "slurm_job_id": "19862",
+  "gate1_status": "PASS",
+  "failure_count": 0,
+  "failures": [],
+  "checks": {
+    "integrity_layer_a": {
+      "rows": 26294,
+      "pk_unique": true,
+      "target_nonfinite": 0,
+      "provenance_missing": 0
+    },
+    "integrity_foodenzy_db_v1": {
+      "rows": 2190,
+      "pk_unique": true,
+      "target_nonfinite": 0,
+      "provenance_missing": 0
+    },
+    "integrity_foodenzy_scaffolds_v1": {
+      "rows": 468,
+      "pk_unique": true,
+      "target_nonfinite": 0,
+      "provenance_missing": 0
+    },
+    "integrity_layer_c": {
+      "rows": 10379,
+      "pk_unique": true,
+      "target_nonfinite": 0,
+      "provenance_missing": 0
+    },
+    "wt_residue_alignment_mismatches": 0,
+    "s30_cv_vs_holdout_leaks": {
+      "fwd": 0,
+      "rev": 0
+    },
+    "s30_cross_fold_leaks": {
+      "fold_0": 0,
+      "fold_1": 0,
+      "fold_2": 0,
+      "fold_3": 0,
+      "fold_4": 0
+    },
+    "loeo_train_vs_test_leaks": {
+      "LOEO_hide_Amidase_Hydrolase": 0,
+      "LOEO_hide_Endolysin_GH24": 0,
+      "LOEO_hide_Esterase_Lipase": 0,
+      "LOEO_hide_Glycosidase_GH1_GH18": 0,
+      "LOEO_hide_Lysozyme_GH22": 0
+    },
+    "lopo_source_vs_target_leaks_id40": {
+      "fwd": 0,
+      "rev": 0,
+      "support_query_cluster_overlap": 0
+    }
+  }
+}

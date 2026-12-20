@@ -1,0 +1,13 @@
+budget_tier	variant	mean_ndcg10_functional	mean_functional_hit_at_10	t2_hewl_acid_ndcg10	t2_hewl_acid_dead_fpr10	t3_hewl_65c_ndcg10	mean_nac_fail_fpr_at_10	t5_acid_shift_spearman	t5_sign_flips_resolved	total_gpu_hours_6tasks
+B1_Low_1x	A3_Full	0.8628	0.4833	0.8471	0.0	0.8489	0.0	0.0167	0/8	3.2292
+B1_Low_1x	A3_NoHardVeto	0.8335	0.4667	0.6907	0.3	0.8489	0.0667	0.0167	0/8	3.5483
+B1_Low_1x	A3_NoUncTriage	0.8572	0.4833	0.8224	0.0	0.8502	0.0	0.1582	1/8	3.1969
+B1_Low_1x	A3_HeavyMDRMSD	0.8592	0.4833	0.8471	0.0	0.8411	0.0	-0.0946	0/8	3.2292
+B2_Med_2x	A3_Full	0.8629	0.4833	0.8471	0.0	0.8506	0.0	0.2298	1/8	6.8529
+B2_Med_2x	A3_NoHardVeto	0.8338	0.4667	0.6885	0.3	0.8506	0.0667	0.2298	1/8	7.4129
+B2_Med_2x	A3_NoUncTriage	0.8559	0.4833	0.8471	0.0	0.8506	0.0	0.116	1/8	6.907
+B2_Med_2x	A3_HeavyMDRMSD	0.8617	0.5	0.8471	0.0	0.8326	0.0	0.1096	1/8	6.8529
+B3_High_4x	A3_Full	0.8624	0.4833	0.8471	0.0	0.8506	0.0	0.3462	5/8	14.8706
+B3_High_4x	A3_NoHardVeto	0.8333	0.4667	0.6885	0.3	0.8506	0.0667	0.3452	5/8	15.8326
+B3_High_4x	A3_NoUncTriage	0.8623	0.4833	0.8471	0.0	0.8506	0.0	0.3462	5/8	14.8458
+B3_High_4x	A3_HeavyMDRMSD	0.8636	0.5	0.8471	0.0	0.8419	0.0	0.2591	6/8	14.8706

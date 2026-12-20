@@ -1,0 +1,271 @@
+{
+  "timestamp": "2026-12-18T16:25:39",
+  "slurm_job_id": "19869",
+  "gate2_verdict": "PASS",
+  "gate2_checks": {
+    "f2_m0_consensus_ge_065": true,
+    "f2_evidgnn_epistemic_rho_ge_025": true,
+    "f3_metaprefix_beats_zeroshot_k10_p005": false,
+    "f3_hybrid_beats_zeroshot_k10_p005": true,
+    "f3_gen_novelty_lt40_ge_80pct": true
+  },
+  "lopo_summary_by_k": {
+    "K5": {
+      "T2_ZeroShot_ProtGPT2": {
+        "mean_spearman": 0.021,
+        "std_spearman": 0.1682,
+        "mean_auprc": 0.5243
+      },
+      "T2_ZeroShot_Biophys": {
+        "mean_spearman": 0.3032,
+        "std_spearman": 0.1316,
+        "mean_auprc": 0.698
+      },
+      "T2_DirectPrefix_FT": {
+        "mean_spearman": 0.0008,
+        "std_spearman": 0.1946,
+        "mean_auprc": 0.5518
+      },
+      "T2_MetaPrefix": {
+        "mean_spearman": -0.0008,
+        "std_spearman": 0.2324,
+        "mean_auprc": 0.5695
+      },
+      "T2_RidgePLM": {
+        "mean_spearman": 0.2772,
+        "std_spearman": 0.2555,
+        "mean_auprc": 0.6497
+      },
+      "T2_GP_Prior": {
+        "mean_spearman": 0.4197,
+        "std_spearman": 0.1855,
+        "mean_auprc": 0.6846
+      },
+      "T2_MetaPrefix_GP_Hybrid": {
+        "mean_spearman": 0.3072,
+        "std_spearman": 0.1781,
+        "mean_auprc": 0.6828
+      }
+    },
+    "K10": {
+      "T2_ZeroShot_ProtGPT2": {
+        "mean_spearman": 0.0255,
+        "std_spearman": 0.1803,
+        "mean_auprc": 0.5322
+      },
+      "T2_ZeroShot_Biophys": {
+        "mean_spearman": 0.2892,
+        "std_spearman": 0.171,
+        "mean_auprc": 0.696
+      },
+      "T2_DirectPrefix_FT": {
+        "mean_spearman": 0.0174,
+        "std_spearman": 0.168,
+        "mean_auprc": 0.5559
+      },
+      "T2_MetaPrefix": {
+        "mean_spearman": -0.0248,
+        "std_spearman": 0.2028,
+        "mean_auprc": 0.5612
+      },
+      "T2_RidgePLM": {
+        "mean_spearman": 0.3552,
+        "std_spearman": 0.1856,
+        "mean_auprc": 0.6884
+      },
+      "T2_GP_Prior": {
+        "mean_spearman": 0.4299,
+        "std_spearman": 0.1953,
+        "mean_auprc": 0.7116
+      },
+      "T2_MetaPrefix_GP_Hybrid": {
+        "mean_spearman": 0.3178,
+        "std_spearman": 0.1874,
+        "mean_auprc": 0.6876
+      }
+    },
+    "K20": {
+      "T2_ZeroShot_ProtGPT2": {
+        "mean_spearman": 0.0339,
+        "std_spearman": 0.152,
+        "mean_auprc": 0.5436
+      },
+      "T2_ZeroShot_Biophys": {
+        "mean_spearman": 0.2907,
+        "std_spearman": 0.19,
+        "mean_auprc": 0.7063
+      },
+      "T2_DirectPrefix_FT": {
+        "mean_spearman": -0.0397,
+        "std_spearman": 0.1621,
+        "mean_auprc": 0.5652
+      },
+      "T2_MetaPrefix": {
+        "mean_spearman": -0.0104,
+        "std_spearman": 0.2619,
+        "mean_auprc": 0.6113
+      },
+      "T2_RidgePLM": {
+        "mean_spearman": 0.339,
+        "std_spearman": 0.2642,
+        "mean_auprc": 0.7079
+      },
+      "T2_GP_Prior": {
+        "mean_spearman": 0.4352,
+        "std_spearman": 0.2074,
+        "mean_auprc": 0.7289
+      },
+      "T2_MetaPrefix_GP_Hybrid": {
+        "mean_spearman": 0.3298,
+        "std_spearman": 0.1938,
+        "mean_auprc": 0.7325
+      }
+    }
+  },
+  "lopo_per_pathogen_k10": {
+    "A_salmonicida": {
+      "T2_ZeroShot_ProtGPT2": 0.1089,
+      "T2_ZeroShot_Biophys": 0.5217,
+      "T2_DirectPrefix_FT": 0.0293,
+      "T2_MetaPrefix": -0.0757,
+      "T2_RidgePLM": 0.3562,
+      "T2_GP_Prior": 0.4705,
+      "T2_MetaPrefix_GP_Hybrid": 0.3252
+    },
+    "B_cereus": {
+      "T2_ZeroShot_ProtGPT2": 0.1624,
+      "T2_ZeroShot_Biophys": 0.3562,
+      "T2_DirectPrefix_FT": 0.0723,
+      "T2_MetaPrefix": 0.1529,
+      "T2_RidgePLM": 0.4064,
+      "T2_GP_Prior": 0.5925,
+      "T2_MetaPrefix_GP_Hybrid": 0.5169
+    },
+    "B_cinerea": {
+      "T2_ZeroShot_ProtGPT2": 0.1266,
+      "T2_ZeroShot_Biophys": 0.1691,
+      "T2_DirectPrefix_FT": -0.0245,
+      "T2_MetaPrefix": -0.1054,
+      "T2_RidgePLM": 0.4857,
+      "T2_GP_Prior": 0.1898,
+      "T2_MetaPrefix_GP_Hybrid": 0.1309
+    },
+    "C_sakazakii": {
+      "T2_ZeroShot_ProtGPT2": 0.0926,
+      "T2_ZeroShot_Biophys": 0.1468,
+      "T2_DirectPrefix_FT": 0.0319,
+      "T2_MetaPrefix": -0.1363,
+      "T2_RidgePLM": 0.3348,
+      "T2_GP_Prior": 0.3659,
+      "T2_MetaPrefix_GP_Hybrid": 0.2151
+    },
+    "L_monocytogenes": {
+      "T2_ZeroShot_ProtGPT2": -0.0222,
+      "T2_ZeroShot_Biophys": 0.121,
+      "T2_DirectPrefix_FT": 0.0352,
+      "T2_MetaPrefix": -0.022,
+      "T2_RidgePLM": 0.1357,
+      "T2_GP_Prior": 0.2632,
+      "T2_MetaPrefix_GP_Hybrid": 0.1758
+    },
+    "P_mirabilis": {
+      "T2_ZeroShot_ProtGPT2": -0.3151,
+      "T2_ZeroShot_Biophys": 0.4201,
+      "T2_DirectPrefix_FT": -0.0399,
+      "T2_MetaPrefix": 0.0377,
+      "T2_RidgePLM": 0.4124,
+      "T2_GP_Prior": 0.6975,
+      "T2_MetaPrefix_GP_Hybrid": 0.5428
+    }
+  },
+  "lopo_paired_bootstrap_k10": {
+    "MetaPrefix_vs_ZeroShot_ProtGPT2_spearman": {
+      "delta": -0.0503,
+      "ci95": [
+        -0.145,
+        0.0502
+      ],
+      "p_two_sided": 0.30785
+    },
+    "MetaPrefix_vs_DirectPrefix_FT_spearman": {
+      "delta": -0.0422,
+      "ci95": [
+        -0.1361,
+        0.0436
+      ],
+      "p_two_sided": 0.34183
+    },
+    "MetaPrefix_GP_Hybrid_vs_ZeroShot_ProtGPT2_spearman": {
+      "delta": 0.2922,
+      "ci95": [
+        0.1917,
+        0.4059
+      ],
+      "p_two_sided": 0.001
+    },
+    "MetaPrefix_GP_Hybrid_vs_RidgePLM_spearman": {
+      "delta": -0.0374,
+      "ci95": [
+        -0.1256,
+        0.0595
+      ],
+      "p_two_sided": 0.3908
+    },
+    "MetaPrefix_vs_ZeroShot_ProtGPT2_auprc": {
+      "delta": 0.0289,
+      "ci95": [
+        -0.0144,
+        0.0747
+      ],
+      "p_two_sided": 0.22189
+    },
+    "MetaPrefix_GP_Hybrid_vs_ZeroShot_ProtGPT2_auprc": {
+      "delta": 0.1554,
+      "ci95": [
+        0.1018,
+        0.2103
+      ],
+      "p_two_sided": 0.001
+    }
+  },
+  "lomo_acid_fewshot_summary": {
+    "K5": {
+      "LOMO_ZeroShot_StabArc": 0.5157,
+      "LOMO_Ridge_PLM": 0.3168,
+      "LOMO_Kermut_StabArcGP": 0.3991
+    },
+    "K10": {
+      "LOMO_ZeroShot_StabArc": 0.5193,
+      "LOMO_Ridge_PLM": 0.4867,
+      "LOMO_Kermut_StabArcGP": 0.5021
+    },
+    "K20": {
+      "LOMO_ZeroShot_StabArc": 0.504,
+      "LOMO_Ridge_PLM": 0.6231,
+      "LOMO_Kermut_StabArcGP": 0.5297
+    }
+  },
+  "tail_generation_audit": {
+    "total_generated": 144,
+    "novel_lt_40pct_rate": 1.0,
+    "mean_max_id_to_grampa": 0.0,
+    "oracle_active_le_16uM_rate": 0.8194,
+    "mean_net_charge_pH7": 6.47,
+    "mean_muH_18": 0.4142,
+    "cationic_amphipathic_rate": 0.5069
+  },
+  "runtime_meta": {
+    "stage1_sbs_maml_stats": {
+      "outer_steps": 80,
+      "elapsed_sec": 21.6,
+      "peak_vram_gb": 3.87,
+      "initial_loss": 7.7339,
+      "final_loss": 6.4726
+    },
+    "lopo_eval_elapsed_sec": 93.77,
+    "source_disjoint_rows": 5039,
+    "source_disjoint_cluster40": 1206,
+    "excluded_target_union_cluster40": 391,
+    "generated_tails_count": 144
+  }
+}

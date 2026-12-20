@@ -1,0 +1,34 @@
+{
+  "excluded_anomalous_ph_rows": 2,
+  "f4_total_records": 340,
+  "f4_records_by_enzyme_matrix": {
+    "P00698_M0_Buffer": 54,
+    "P00698_M1_AcidJuice": 13,
+    "P00698_M1b_MildAcid": 15,
+    "P00698_M4_ColdPasteur": 36,
+    "P00720_M0_Buffer": 47,
+    "P00720_M1_AcidJuice": 56,
+    "P00720_M1b_MildAcid": 28,
+    "P00720_M4_ColdPasteur": 31,
+    "P61626_M0_Buffer": 30,
+    "P61626_M1_AcidJuice": 30
+  },
+  "f4_unique_sequences_total": 155,
+  "f4_unique_already_in_pilot": 25,
+  "f4_unique_new_to_fold": 130,
+  "f5_md_variant_records_total": 85,
+  "f5_md_pilot_5ns": 30,
+  "f5_md_new_3ns_variants": 55,
+  "f5_md_new_3ns_wt_baselines": 2,
+  "f5_md_by_enzyme_matrix": {
+    "P00698_M0_Buffer": 2,
+    "P00698_M1_AcidJuice": 4,
+    "P00698_M4_ColdPasteur": 36,
+    "P00720_M0_Buffer": 12,
+    "P00720_M1_AcidJuice": 21,
+    "P61626_M0_Buffer": 5,
+    "P61626_M1_AcidJuice": 5
+  },
+  "t4_paired_sign_flips_selected": 3,
+  "hly_paired_sign_flips_selected": 3
+}

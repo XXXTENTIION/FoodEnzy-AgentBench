@@ -1,0 +1,88 @@
+{
+  "layer_a_rows": 26294,
+  "layer_a_dms_counts": {
+    "AMIE_PSEAE_Wrenbeck_2017": 6227,
+    "A4GRB6_PSEAI_Chen_2020": 5004,
+    "BLAT_ECOLX_Firnberg_2014": 4783,
+    "Q59976_STRSQ_Romero_2015": 2999,
+    "ESTA_BACSU_Nutschel_2020": 2172,
+    "A0A247D711_LISMN_Stadelmann_2021": 1653,
+    "VRPI_BPT7_Tsuboyama_2023_2WNM": 1047,
+    "BLAT_ECOLX_Jacquier_2013": 989,
+    "VG08_BPP22_Tsuboyama_2023_2GP8": 723,
+    "Q837P4_ENTFA_Meier_2023": 697
+  },
+  "layer_b_mutation_rows": 2190,
+  "layer_b_matrix_counts": {
+    "M0_Buffer": 1002,
+    "M4_ColdPasteur": 545,
+    "M1_AcidJuice": 423,
+    "M1b_MildAcid": 220
+  },
+  "layer_b_enzyme_counts": {
+    "Staph_Thermonuclease": 772,
+    "T4_Endolysin": 587,
+    "Barnase_Bacillus": 223,
+    "Human_Lysozyme": 183,
+    "HEWL_E1105": 118,
+    "Xylanase_C": 84,
+    "BglB_GH1": 79,
+    "Lipase_P19515": 36,
+    "Xylanase_A": 24,
+    "EstA_Bacsu_Lipase": 20,
+    "Subtilisin_BPN": 15,
+    "TEM1_BetaLactamase": 14,
+    "Amidase_Q8RJN5": 12,
+    "AmiE_Amidase": 10,
+    "BetaLactamase_P00808": 8,
+    "Lambda_Endolysin": 5
+  },
+  "layer_b_scaffold_rows": 468,
+  "layer_b_scaffold_types": {
+    "scaffold_iomp": 250,
+    "scaffold_chitinase": 207,
+    "scaffold_landmark": 11
+  },
+  "layer_b_qc": {
+    "fireprot_raw_subset_rows": 5919,
+    "paired_ddg_dtm_count": 19,
+    "empirical_corr_ddg_dtm": -0.9619,
+    "ddg_to_stability_gain_multiplier": -1.0,
+    "rejected_alignment": 6,
+    "rejected_missing_provenance": 0,
+    "rejected_missing_value": 0,
+    "curated_unique_mutation_matrix_records": 2190,
+    "paired_acid_neutral_unique_mutants": 173,
+    "curated_scaffold_records": 468
+  },
+  "layer_c_rows": 10379,
+  "layer_c_pathogen_counts": {
+    "E_coli": 3208,
+    "S_aureus": 2815,
+    "P_aeruginosa": 1562,
+    "C_albicans": 1198,
+    "S_enterica": 677,
+    "B_cereus": 281,
+    "L_monocytogenes": 236,
+    "P_mirabilis": 125,
+    "B_cinerea": 83,
+    "L_lactis": 71,
+    "C_sakazakii": 63,
+    "A_salmonicida": 60
+  },
+  "split_stats": {
+    "unique_protein_scaffolds": 477,
+    "protein_cluster_30_count": 175,
+    "unique_peptides": 3797,
+    "peptide_cluster_40_count": 1605,
+    "lopo_source_cluster_40_count": 1566,
+    "lopo_targets_built": [
+      "B_cinerea",
+      "L_monocytogenes"
+    ],
+    "lopo_isolated_target_cluster_counts": {
+      "B_cinerea": 14,
+      "L_monocytogenes": 15
+    }
+  }
+}

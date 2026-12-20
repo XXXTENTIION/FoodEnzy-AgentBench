@@ -1,0 +1,17 @@
+{
+  "status": "OK",
+  "orca_batch": "phase5_f6_top15",
+  "case_id": "FEAB_MUT_P00720_G156D_M1_AcidJuice",
+  "uniprot_id": "P00720",
+  "mature_mutation_str": "G156D",
+  "matrix_id": "M1_AcidJuice",
+  "charge": 1,
+  "n_atoms": 131,
+  "e_rs_orca_eh": -3204.243989636749,
+  "e_ts_orca_eh": -3204.167556929053,
+  "dE_orca_r2scan3c_kcal": 47.962,
+  "dE_xtb_best_kcal": 47.85,
+  "abs_err_kcal": 0.112,
+  "rs_wall_sec": 327.08,
+  "ts_wall_sec": 346.71
+}

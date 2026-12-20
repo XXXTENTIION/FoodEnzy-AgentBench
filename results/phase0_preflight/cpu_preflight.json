@@ -1,0 +1,65 @@
+{
+  "timestamp": "2026-12-18T14:44:45",
+  "hostname": "ncucpu-c6",
+  "slurm_job_id": "19857",
+  "cpus": 12,
+  "checks": {
+    "bio_cli": {
+      "mmseqs": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/mmseqs"
+      },
+      "hmmsearch": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/hmmsearch"
+      },
+      "diamond": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/diamond"
+      },
+      "foldseek": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/foldseek"
+      },
+      "mkdssp": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/mkdssp"
+      },
+      "cd-hit": {
+        "available": true,
+        "path": "/public/home/zhouzc/.conda/envs/foodlysinmine_bio/bin/cd-hit"
+      }
+    },
+    "amber24_and_packmol": {
+      "tleap": true,
+      "antechamber": true,
+      "parmchk2": true,
+      "cpptraj": true,
+      "packmol": true,
+      "orca": true
+    },
+    "foodenzy_phys_imports": {
+      "status": "PASS",
+      "openmm": "8.2",
+      "rdkit": "2026.09.3",
+      "mdtraj": "1.11.1",
+      "MDAnalysis": "2.11.0",
+      "pydantic": "2.14.4"
+    },
+    "gfn2_xtb_scan_smoke": {
+      "status": "PASS",
+      "elapsed_sec": 0.24,
+      "returncode": 0,
+      "xtbscan_log_exists": true,
+      "stdout_tail": "-time:     0 d,  0 h,  0 min,  0.223 sec\n *  cpu-time:     0 d,  0 h,  0 min,  2.661 sec\n * ratio c/w:    11.920 speedup\n SCF:\n * wall-time:     0 d,  0 h,  0 min,  0.003 sec\n *  cpu-time:     0 d,  0 h,  0 min,  0.036 sec\n * ratio c/w:    12.345 speedup\n ANC optimizer:\n * wall-time:     0 d,  0 h,  0 min,  0.106 sec\n *  cpu-time:     0 d,  0 h,  0 min,  1.260 sec\n * ratio c/w:    11.934 speedup\n\n",
+      "stderr_tail": "normal termination of xtb\nNote: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL\n"
+    },
+    "orca_r2scan3c_smoke": {
+      "status": "PASS",
+      "elapsed_sec": 11.57,
+      "returncode": 0,
+      "final_sp_energy_Eh": -266.181847885824,
+      "stderr_tail": ""
+    }
+  }
+}

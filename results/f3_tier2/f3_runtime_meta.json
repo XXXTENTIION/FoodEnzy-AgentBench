@@ -1,0 +1,14 @@
+{
+  "stage1_sbs_maml_stats": {
+    "outer_steps": 80,
+    "elapsed_sec": 21.6,
+    "peak_vram_gb": 3.87,
+    "initial_loss": 7.7339,
+    "final_loss": 6.4726
+  },
+  "lopo_eval_elapsed_sec": 93.77,
+  "source_disjoint_rows": 5039,
+  "source_disjoint_cluster40": 1206,
+  "excluded_target_union_cluster40": 391,
+  "generated_tails_count": 144
+}

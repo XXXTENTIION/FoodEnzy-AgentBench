@@ -1,0 +1,17 @@
+{
+  "status": "OK",
+  "orca_batch": "phase5_f6_top15",
+  "case_id": "FEAB_MUT_P61626_T61V_M1_AcidJuice",
+  "uniprot_id": "P61626",
+  "mature_mutation_str": "T43V",
+  "matrix_id": "M1_AcidJuice",
+  "charge": -1,
+  "n_atoms": 108,
+  "e_rs_orca_eh": -2881.693329482235,
+  "e_ts_orca_eh": -2881.622903497658,
+  "dE_orca_r2scan3c_kcal": 44.193,
+  "dE_xtb_best_kcal": 36.28,
+  "abs_err_kcal": 7.913,
+  "rs_wall_sec": 242.96,
+  "ts_wall_sec": 299.76
+}

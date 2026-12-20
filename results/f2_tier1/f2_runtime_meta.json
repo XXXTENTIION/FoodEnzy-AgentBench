@@ -1,0 +1,16 @@
+{
+  "esmc_and_stabilityarc_runtime": {
+    "load_sec": 0.64,
+    "infer_sec": 9.91,
+    "total_masked_positions": 2327,
+    "total_residues_processed": 724772,
+    "throughput_res_per_sec": 73102.4,
+    "peak_vram_gb": 4.22
+  },
+  "evidential_gnn_cv_sec": 15.65,
+  "not_run_models": {
+    "hyplm_flash": "NOT_RUN: requires flash-attn (not installed in ESM-Ezy/foodlysinmine_ml); Path C fallback active using cached ESM2-T33 (650M) + ESMC-600M",
+    "guesser_pretrained_madrax": "NOT_RUN: requires external Bitbucket dependency madrax==0.0.5; replaced with zero-leakage cluster_30-CV PyG FEAB-EvidentialGNN (Normal-Inverse-Gamma)",
+    "esm_if1": "NOT_RUN: fair-esm (Py3.11 foodlysinmine_ml) and torch_geometric (Py3.10 ESM-Ezy) reside in separate read-only envs"
+  }
+}

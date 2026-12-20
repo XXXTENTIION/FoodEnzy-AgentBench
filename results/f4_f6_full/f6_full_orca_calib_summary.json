@@ -1,0 +1,14 @@
+{
+  "n_orca_total": 27,
+  "by_enzyme": {
+    "P00720": 13,
+    "P00698": 9,
+    "P61626": 5
+  },
+  "spearman_rho": 0.4725,
+  "spearman_p": 0.0128143632713537,
+  "pearson_r": 0.5356,
+  "pearson_p": 0.00398397688358645,
+  "raw_mae_kcal": 4.835,
+  "relative_ddE_mae_kcal": 4.705
+}

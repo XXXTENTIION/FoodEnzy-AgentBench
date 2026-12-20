@@ -1,0 +1,74 @@
+{
+  "timestamp": "2026-12-18T15:14:34",
+  "hostname": "ncugpu-g1",
+  "slurm_job_id": "19858",
+  "checks": {
+    "esm_ezy_pyg_cuda": {
+      "status": "PASS",
+      "python": "3.10.14",
+      "torch": "2.3.1",
+      "cuda": "11.8",
+      "torch_geometric": "2.7.0",
+      "transformers": "4.48.1",
+      "esm": "3.2.1",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_vram_gb": 23.65
+    },
+    "ml_models_and_metaprefix": {
+      "status": "PASS",
+      "protgpt2_metaprefix_smoke": {
+        "status": "PASS",
+        "elapsed_sec": 3.27,
+        "peak_vram_gb": 1.55,
+        "prefix_grad_ok": true
+      },
+      "esmc_600m_cache": {
+        "exists": true
+      },
+      "stability_arc_cache": {
+        "exists": true
+      },
+      "esm2_t33_cache": {
+        "exists": true
+      },
+      "esm_if1_cache": {
+        "exists": true
+      }
+    },
+    "boltz2": {
+      "status": "PASS",
+      "wrapper_exists": true,
+      "submit_script_exists": true,
+      "conf_ckpt": true,
+      "aff_ckpt": true,
+      "cli_help_rc": 0
+    },
+    "amber24_pmemd_cuda": {
+      "status": "PASS",
+      "elapsed_sec": 1.22,
+      "min_rc": 0,
+      "md_rc": 0,
+      "stderr_tail": "           0\nNote: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL\n"
+    },
+    "openmm8_gpu_smoke": {
+      "status": "PASS",
+      "openmm_version": "8.2",
+      "available_platforms": [
+        "Reference",
+        "CPU",
+        "CUDA",
+        "OpenCL"
+      ],
+      "used_platform": "CUDA",
+      "potential_energy_kcal_mol": -7716.18,
+      "elapsed_sec": 3.15
+    },
+    "third_party_repos": {
+      "ringavity": true,
+      "hyplm_flash": true,
+      "stabilityarc": true,
+      "guesser": false,
+      "metaprefix": true
+    }
+  }
+}

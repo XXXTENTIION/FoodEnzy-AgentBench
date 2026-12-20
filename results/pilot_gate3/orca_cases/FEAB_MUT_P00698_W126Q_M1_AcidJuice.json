@@ -1,0 +1,16 @@
+{
+  "status": "OK",
+  "case_id": "FEAB_MUT_P00698_W126Q_M1_AcidJuice",
+  "uniprot_id": "P00698",
+  "mature_mutation_str": "W108Q",
+  "matrix_id": "M1_AcidJuice",
+  "charge": -1,
+  "n_atoms": 111,
+  "e_rs_orca_eh": -2921.011202747618,
+  "e_ts_orca_eh": -2920.926257833863,
+  "dE_orca_r2scan3c_kcal": 53.304,
+  "dE_xtb_best_kcal": 48.81,
+  "abs_err_kcal": 4.494,
+  "rs_wall_sec": 276.52,
+  "ts_wall_sec": 280.53
+}

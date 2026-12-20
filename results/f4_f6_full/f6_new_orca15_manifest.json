@@ -1,0 +1,19 @@
+{
+  "cases": [
+    "FEAB_WT_P61626_M0_Buffer",
+    "FEAB_WT_P61626_M1_AcidJuice",
+    "FEAB_MUT_P61626_T61V_M1_AcidJuice",
+    "FEAB_MUT_P61626_E25Q_M1_AcidJuice",
+    "FEAB_MUT_P61626_I41A_M1_AcidJuice",
+    "FEAB_MUT_P00698_G120R_M4_ColdPasteur",
+    "FEAB_MUT_P00698_H33L_M4_ColdPasteur",
+    "FEAB_MUT_P00698_R91K_M4_ColdPasteur",
+    "FEAB_MUT_P00698_I73F_M4_ColdPasteur",
+    "FEAB_MUT_P00698_T58I_M4_ColdPasteur",
+    "FEAB_MUT_P00720_G156D_M1_AcidJuice",
+    "FEAB_MUT_P00720_Q105G_M1_AcidJuice",
+    "FEAB_MUT_P00720_L7A_M1_AcidJuice",
+    "FEAB_MUT_P00720_M102K_M1_AcidJuice",
+    "FEAB_MUT_P00720_F104A_M1_AcidJuice"
+  ]
+}

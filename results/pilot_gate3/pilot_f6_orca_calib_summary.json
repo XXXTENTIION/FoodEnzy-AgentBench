@@ -1,0 +1,8 @@
+{
+  "n_orca_cases": 12,
+  "spearman_rho": 0.6294,
+  "spearman_p": 0.02831967129576002,
+  "raw_mae_kcal": 5.093,
+  "relative_ddE_mae_kcal": 4.279,
+  "gate3_calib_pass_rho_ge_070": false
+}

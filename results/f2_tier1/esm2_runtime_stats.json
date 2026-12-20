@@ -1,0 +1,20 @@
+{
+  "esm2_t30_llr": {
+    "checkpoint": "/public/home/zhouzc/.cache/torch/hub/checkpoints/esm2_t30_150M_UR50D.pt",
+    "load_sec": 0.86,
+    "infer_sec": 9.36,
+    "total_masked_positions": 2327,
+    "total_residues_processed": 724772,
+    "throughput_res_per_sec": 77411.1,
+    "peak_vram_gb": 3.0
+  },
+  "esm2_t33_llr": {
+    "checkpoint": "/public/home/zhouzc/.cache/torch/hub/checkpoints/esm2_t33_650M_UR50D.pt",
+    "load_sec": 2.91,
+    "infer_sec": 16.85,
+    "total_masked_positions": 2327,
+    "total_residues_processed": 724772,
+    "throughput_res_per_sec": 43013.9,
+    "peak_vram_gb": 3.23
+  }
+}
